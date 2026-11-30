@@ -1,0 +1,34 @@
+# Compilación y caché de .NET / Visual Studio
+[Bb]in/
+[Oo]bj/
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.rsuser
+*.userosscache
+*.sln.docstates
+*.nupkg
+*.snupkg
+packages/
+Publish/
+*.log
+
+# Multiplataforma (Android, iOS, macOS, Windows)
+.gradle/
+*.apk
+*.aab
+*.ipa
+*.app
+*.msix
+*.msixbundle
+.DS_Store
+Thumbs.db
+
+# Secretos y configuraciones locales
+appsettings.*.json
+!appsettings.json
+*.keystore
+*.p12
+*.pfx
