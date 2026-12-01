@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:vm="clr-namespace:DataBridge_TP.ViewModels"
+    xmlns:entities="clr-namespace:DataBridge.Data.Entities;assembly=DataBridge.Data"
+    x:Class="DataBridge_TP.Views.CategoriasPage"
+    x:DataType="vm:CategoriasViewModel"
+    Title="Categorías">
+
+    <Grid
+        Padding="20"
+        RowDefinitions="Auto,*"
+        RowSpacing="12">
+
+        <VerticalStackLayout
+            Grid.Row="0"
+            Spacing="10">
+
+            <Label
+                Text="Administración de categorías"
+                FontSize="24"
+                FontAttributes="Bold" />
+
+            <!-- // ! RÚBRICA 6: Formulario con Data Binding -->
+            <Entry
+                Placeholder="Nombre de la categoría"
+                MaxLength="80"
+                Text="{Binding Nombre}" />
+
+            <!-- // ! RÚBRICA 12: Acciones del CRUD -->
+            <Grid
+                ColumnDefinitions="*,*,*"
+                ColumnSpacing="8">
+
+                <Button
+                    Grid.Column="0"
+                    Text="{Binding TextoGuardar}"
+                    Command="{Binding GuardarCommand}" />
+
+                <Button
+                    Grid.Column="1"
+                    Text="Nuevo"
+                    Command="{Binding NuevoCommand}" />
+
+                <Button
+                    Grid.Column="2"
+                    Text="Eliminar"
+                    IsEnabled="{Binding PuedeEliminar}"
+                    Clicked="OnEliminarClicked" />
+
+            </Grid>
+
+            <ActivityIndicator
+                IsRunning="{Binding EstaOcupado}"
+                IsVisible="{Binding EstaOcupado}" />
+
+            <Label
+                TextColor="DarkOrange"
+                Text="{Binding Mensaje}"
+                LineBreakMode="WordWrap" />
+
+            <Label
+                Text="Categorías registradas"
+                FontSize="18"
+                FontAttributes="Bold" />
+
+            <Label
+                Text="Selecciona una categoría para editarla."
+                FontSize="12"
+                TextColor="Gray" />
+
+        </VerticalStackLayout>
+
+        <!-- // ! RÚBRICA 6: ObservableCollection mediante Binding -->
+        <!-- // ! RÚBRICA 7 (PARCIAL): CollectionView y DataTemplate -->
+        <CollectionView
+            Grid.Row="1"
+            ItemsSource="{Binding ListaCategorias}"
+            SelectedItem="{Binding CategoriaSeleccionada, Mode=TwoWay}"
+            SelectionMode="Single">
+
+            <CollectionView.ItemTemplate>
+
+                <DataTemplate x:DataType="entities:Categorias">
+
+                    <Border
+                        Padding="12"
+                        Margin="0,4">
+
+                        <Label
+                            Text="{Binding Nombre}"
+                            FontAttributes="Bold"
+                            FontSize="16" />
+
+                    </Border>
+
+                </DataTemplate>
+
+            </CollectionView.ItemTemplate>
+
+            <CollectionView.EmptyView>
+                <Label Text="No hay categorías registradas." />
+            </CollectionView.EmptyView>
+
+        </CollectionView>
+
+    </Grid>
+
+</ContentPage>

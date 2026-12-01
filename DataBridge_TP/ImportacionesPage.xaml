@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:vm="clr-namespace:DataBridge_TP.ViewModels"
+    xmlns:imp="clr-namespace:DataBridge_TP.Importacion"
+    xmlns:contrato="clr-namespace:DataBridge_TP.Importacion.contrato"
+    x:Class="DataBridge_TP.Views.ImportacionesPage"
+    x:DataType="vm:ImportacionesViewModel"
+    Title="Importaciones">
+
+    <Grid
+        Padding="20"
+        RowDefinitions="Auto,*,*"
+        RowSpacing="12">
+
+        <VerticalStackLayout
+            Grid.Row="0"
+            Spacing="10">
+
+            <Label
+                Text="Importación de catálogos"
+                FontSize="24"
+                FontAttributes="Bold" />
+
+            <Label
+                Text="Selecciona el proveedor y el archivo que deseas validar."
+                FontSize="14"
+                TextColor="Gray" />
+
+            <!-- // ! RÚBRICA 6: Data Binding del formulario -->
+            <Picker
+                x:DataType="{x:Null}"
+                Title="Selecciona un proveedor activo"
+                ItemsSource="{Binding ListaProveedores}"
+                ItemDisplayBinding="{Binding Nombre}"
+                SelectedItem="{Binding ProveedorSeleccionado, Mode=TwoWay}" />
+
+            <Label
+                Text="{Binding NombreArchivo}"
+                LineBreakMode="WordWrap" />
+
+            <!-- // ! RÚBRICA 9: Controles de proceso y cancelación -->
+            <Grid
+                ColumnDefinitions="*,*,*"
+                ColumnSpacing="8">
+
+                <Button
+                    Grid.Column="0"
+                    Text="Seleccionar archivo"
+                    IsEnabled="{Binding PuedeSeleccionar}"
+                    Command="{Binding SeleccionarArchivoCommand}" />
+
+                <Button
+                    Grid.Column="1"
+                    Text="Validar y registrar"
+                    IsEnabled="{Binding PuedeProcesar}"
+                    Command="{Binding ProcesarCommand}" />
+
+                <Button
+                    Grid.Column="2"
+                    Text="Cancelar"
+                    IsEnabled="{Binding PuedeCancelar}"
+                    Command="{Binding CancelarCommand}" />
+
+            </Grid>
+
+            <!-- // ! RÚBRICA 9: Barra enlazada a IProgress<T> -->
+            <ProgressBar
+                Progress="{Binding Progreso}"
+                IsVisible="{Binding EstaOcupado}" />
+
+            <ActivityIndicator
+                IsRunning="{Binding EstaOcupado}"
+                IsVisible="{Binding EstaOcupado}" />
+
+            <Label
+                Text="{Binding Mensaje}"
+                LineBreakMode="WordWrap" />
+
+            <Label
+                Text="Resultados de validación"
+                FontSize="18"
+                FontAttributes="Bold" />
+
+        </VerticalStackLayout>
+
+        <!-- // ! RÚBRICA 6: Resultados mediante ObservableCollection -->
+        <CollectionView
+            Grid.Row="1"
+            ItemsSource="{Binding Resultados}"
+            SelectionMode="None">
+
+            <CollectionView.ItemTemplate>
+
+                <DataTemplate x:DataType="contrato:ResultadoFilaRevision">
+
+                    <Border Padding="12" Margin="0,4">
+
+                        <VerticalStackLayout Spacing="4">
+
+                            <Grid ColumnDefinitions="*,Auto">
+
+                                <Label
+                                    Text="{Binding Nombre}"
+                                    FontAttributes="Bold" />
+
+                                <Label
+                                    Grid.Column="1"
+                                    Text="{Binding Estado}" />
+
+                            </Grid>
+
+                            <Label
+                                Text="{Binding Sku, StringFormat='SKU: {0}'}" />
+
+                            <Label
+                                Text="{Binding Categoria, StringFormat='Categoría: {0}'}" />
+
+                            <Label
+                                Text="{Binding Detalle}"
+                                FontSize="12"
+                                LineBreakMode="WordWrap" />
+
+                        </VerticalStackLayout>
+
+                    </Border>
+
+                </DataTemplate>
+
+            </CollectionView.ItemTemplate>
+
+            <CollectionView.EmptyView>
+                <Label Text="Todavía no se ha procesado ningún archivo." />
+            </CollectionView.EmptyView>
+
+        </CollectionView>
+
+        <!-- // ! RÚBRICA 12: Historial obtenido mediante JOIN -->
+        <Grid
+            Grid.Row="2"
+            RowDefinitions="Auto,*"
+            RowSpacing="8">
+
+            <Label
+                Grid.Row="0"
+                Text="Historial de importaciones"
+                FontSize="18"
+                FontAttributes="Bold" />
+
+            <CollectionView
+                Grid.Row="1"
+                ItemsSource="{Binding Historial}"
+                SelectionMode="Single"
+                SelectionChanged="OnHistorialSelectionChanged">
+
+                <CollectionView.ItemTemplate>
+
+                    <DataTemplate x:DataType="imp:LoteResumen">
+
+                        <Border Padding="12" Margin="0,4">
+
+                            <VerticalStackLayout Spacing="4">
+
+                                <Grid ColumnDefinitions="*,Auto">
+
+                                    <Label
+                                        Text="{Binding Archivo}"
+                                        FontAttributes="Bold" />
+
+                                    <Label
+                                        Grid.Column="1"
+                                        Text="{Binding Estado}" />
+
+                                </Grid>
+
+                                <Label
+                                    Text="{Binding Proveedor, StringFormat='Proveedor: {0}'}" />
+
+                                <Label
+                                    Text="{Binding Formato, StringFormat='Formato: {0}'}" />
+
+                                <Label
+                                    Text="{Binding Id, StringFormat='Lote: {0}'}" />
+
+                                <Label
+                                    Text="{Binding FechaInicio,
+                                        StringFormat='Inicio: {0:dd/MM/yyyy HH:mm}'}"
+                                    FontSize="12" />
+
+                            </VerticalStackLayout>
+
+                        </Border>
+
+                    </DataTemplate>
+
+                </CollectionView.ItemTemplate>
+
+                <CollectionView.EmptyView>
+                    <Label Text="No existen importaciones registradas." />
+                </CollectionView.EmptyView>
+
+            </CollectionView>
+
+        </Grid>
+
+    </Grid>
+
+</ContentPage>

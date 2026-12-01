@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:vm="clr-namespace:DataBridge_TP.ViewModels"
+    xmlns:imp="clr-namespace:DataBridge_TP.Importacion"
+    x:Class="DataBridge_TP.Views.DetalleLotePage"
+    x:DataType="vm:DetalleLoteViewModel"
+    Title="Detalle de importación">
+
+    <Grid
+        Padding="20"
+        RowDefinitions="Auto,*"
+        RowSpacing="12">
+
+        <VerticalStackLayout
+            Grid.Row="0"
+            Spacing="10">
+
+            <Label
+                Text="Detalle de importación"
+                FontSize="24"
+                FontAttributes="Bold" />
+
+            <!-- // ! RÚBRICA 6: Datos del ViewModel mediante Binding -->
+            <Label
+                Text="{Binding Lote.Id, StringFormat='Lote #{0}'}"
+                FontSize="18"
+                FontAttributes="Bold" />
+
+            <Label
+                Text="{Binding Lote.Archivo}"
+                FontAttributes="Bold" />
+
+            <Grid
+                ColumnDefinitions="*,*"
+                ColumnSpacing="10">
+
+                <Label
+                    Grid.Column="0"
+                    Text="{Binding Lote.Proveedor,
+                           StringFormat='Proveedor: {0}'}" />
+
+                <Label
+                    Grid.Column="1"
+                    Text="{Binding Lote.Formato,
+                           StringFormat='Formato: {0}'}" />
+
+            </Grid>
+
+            <Label
+                Text="{Binding Lote.Estado,
+                       StringFormat='Estado: {0}'}" />
+
+            <Label
+                Text="{Binding Fechas}"
+                FontSize="12"
+                TextColor="Gray" />
+
+            <Label
+                Text="{Binding Resumen}"
+                FontAttributes="Bold" />
+
+            <ActivityIndicator
+                IsRunning="{Binding EstaOcupado}"
+                IsVisible="{Binding EstaOcupado}" />
+
+            <Label
+                Text="{Binding Mensaje}"
+                LineBreakMode="WordWrap" />
+
+            <Label
+                Text="Registros del lote"
+                FontSize="18"
+                FontAttributes="Bold" />
+
+            <Label
+                Text="{Binding Resumen}"
+                FontAttributes="Bold" />
+
+
+            <!-- // ! RÚBRICA 6: Binding de una propiedad calculada -->
+            <!-- // ! RÚBRICA 12: Aplicar registros válidos al catálogo -->
+            <Button
+                Text="Aplicar al catálogo"
+                IsEnabled="{Binding PuedeAplicar}"
+                Clicked="OnAplicarClicked" />
+
+
+        </VerticalStackLayout>
+
+        <!-- // ! RÚBRICA 6: ObservableCollection en XAML -->
+        <!-- // ! RÚBRICA 7: CollectionView y DataTemplate -->
+        <CollectionView
+            Grid.Row="1"
+            ItemsSource="{Binding Filas}"
+            SelectionMode="None">
+
+            <CollectionView.ItemTemplate>
+
+                <DataTemplate x:DataType="imp:FilaDetalleLote">
+
+                    <Border
+                        Padding="12"
+                        Margin="0,4">
+
+                        <VerticalStackLayout Spacing="5">
+
+                            <Grid ColumnDefinitions="*,Auto">
+
+                                <Label
+                                    Text="{Binding NumeroFila,
+                                           StringFormat='Fila {0}'}"
+                                    FontAttributes="Bold" />
+
+                                <Label
+                                    Grid.Column="1"
+                                    Text="{Binding Resultado}"
+                                    FontAttributes="Bold" />
+
+                            </Grid>
+
+                            <Label
+                                Text="{Binding Nombre}"
+                                FontSize="16"
+                                FontAttributes="Bold" />
+
+                            <Grid ColumnDefinitions="*,*">
+
+                                <Label
+                                    Text="{Binding Sku,
+                                           StringFormat='SKU: {0}'}" />
+
+                                <Label
+                                    Grid.Column="1"
+                                    Text="{Binding Categoria,
+                                           StringFormat='Categoría: {0}'}" />
+
+                            </Grid>
+
+                            <Grid ColumnDefinitions="*,*">
+
+                                <Label
+                                    Text="{Binding Precio,
+                                           StringFormat='Precio: {0}'}" />
+
+                                <Label
+                                    Grid.Column="1"
+                                    Text="{Binding Stock,
+                                           StringFormat='Stock: {0}'}" />
+
+                            </Grid>
+
+                            <Label
+                                Text="{Binding Mensaje}"
+                                FontSize="12"
+                                LineBreakMode="WordWrap" />
+
+                            <Label
+                                Text="{Binding ProductoId,
+                                           StringFormat='Producto relacionado (ID): {0}'}"
+                                FontSize="12"
+                                TextColor="Gray" />
+
+                        </VerticalStackLayout>
+
+                    </Border>
+
+                </DataTemplate>
+
+            </CollectionView.ItemTemplate>
+
+            <CollectionView.EmptyView>
+                <Label
+                    Text="Este lote no tiene registros de detalle." />
+            </CollectionView.EmptyView>
+
+        </CollectionView>
+
+    </Grid>
+
+</ContentPage>

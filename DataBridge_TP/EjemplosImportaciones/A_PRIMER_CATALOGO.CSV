@@ -1,0 +1,7 @@
+
+Nombre,Sku,Precio,Stock,Categoria
+Laptop Lenovo,LP-001,12500.50,8,Electrónica
+Mouse Logitech,MS-002,350.00,25,Accesorios
+Teclado Mecánico,TC-003,-50,10,Accesorios
+Monitor Samsung,MN-004,2500.999,5,Electrónica
+Webcam Logitech,WC-005,800.00,-3,Accesorios

@@ -4,29 +4,47 @@
     xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
     x:Class="DataBridge_TP.MainPage"
-    Title="DataBridge">
+    Title="Inicio">
 
-    <VerticalStackLayout Padding="30" Spacing="20">
-
-        <Label
-            Text="DataBridge - SQL Server"
-            FontSize="24"
-            FontAttributes="Bold" />
+    <VerticalStackLayout
+        Padding="30"
+        Spacing="18"
+        VerticalOptions="Center">
 
         <Label
-            Text="Prueba de conexión a DATA_BRIDGE_TP"
-            FontSize="16" />
+            Text="DataBridge"
+            FontSize="30"
+            FontAttributes="Bold"
+            HorizontalOptions="Center" />
+
+        <Label
+            Text="Proyecto Final - Tecnologías de Programación"
+            FontSize="16"
+            HorizontalTextAlignment="Center" />
+
+        <Label
+            Text="Selecciona un módulo para comenzar"
+            HorizontalOptions="Center" />
+
+        <!-- // ! RÚBRICA 7 (PARCIAL): Navegación con Shell. -->
+        <Button
+            Text="Administrar proveedores"
+            Clicked="OnProveedoresClicked" />
 
         <Button
-            x:Name="BtnConexion"
-            Text="Probar conexión"
-            Clicked="OnProbarConexionClicked" />
+            Text="Administrar categorías"
+            Clicked="OnCategoriasClicked" />
 
-        <Label
-            x:Name="LblResultado"
-            Text="Conexión sin comprobar."
-            FontSize="16"
-            LineBreakMode="WordWrap" />
+        <Button
+            Text="Administrar productos"
+            Clicked="OnProductosClicked" />
+
+
+        <!-- // ! RÚBRICA 7 (PARCIAL): Navegación mediante Shell. -->
+        <Button
+            Text="Importar catálogos"
+            Clicked="OnImportacionesClicked" />
+
 
     </VerticalStackLayout>
 

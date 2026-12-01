@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:vm="clr-namespace:DataBridge_TP.ViewModels"
+    xmlns:models="clr-namespace:DataBridge_TP.Models"
+    x:Class="DataBridge_TP.Views.ProductosPage"
+    x:DataType="vm:ProductosViewModel"
+    Title="Productos">
+
+    <Grid Padding="20"
+          RowDefinitions="Auto,*"
+          RowSpacing="12">
+
+        <VerticalStackLayout Grid.Row="0" Spacing="10">
+
+            <Label
+                Text="Administración de productos"
+                FontSize="24"
+                FontAttributes="Bold" />
+
+            <!-- // ! RÚBRICA 6: Formulario con Data Binding -->
+            <Grid ColumnDefinitions="*,*"
+                  RowDefinitions="Auto,Auto,Auto"
+                  ColumnSpacing="10"
+                  RowSpacing="10">
+
+                <Entry
+                    Grid.Row="0"
+                    Placeholder="Nombre del producto"
+                    MaxLength="150"
+                    Text="{Binding Nombre}" />
+
+                <Entry
+                    Grid.Row="0"
+                    Grid.Column="1"
+                    Placeholder="SKU"
+                    MaxLength="40"
+                    Text="{Binding Sku}" />
+
+                <Entry
+                    Grid.Row="1"
+                    Placeholder="Precio"
+                    Keyboard="Numeric"
+                    Text="{Binding PrecioTexto}" />
+
+                <Entry
+                    Grid.Row="1"
+                    Grid.Column="1"
+                    Placeholder="Stock"
+                    Keyboard="Numeric"
+                    Text="{Binding StockTexto}" />
+
+                <!-- // ! RÚBRICA 6: Selección mediante Binding -->
+                <Picker
+                    Grid.Row="2"
+                    Title="Selecciona un proveedor"
+                    x:DataType="{x:Null}"
+                    ItemsSource="{Binding ListaProveedores}"
+                    ItemDisplayBinding="{Binding Nombre}"
+                    SelectedItem="{Binding ProveedorSeleccionado, Mode=TwoWay}" />
+
+                <Picker
+                    Grid.Row="2"
+                    Grid.Column="1"
+                    Title="Selecciona una categoría"
+                    x:DataType="{x:Null}"
+                    ItemsSource="{Binding ListaCategorias}"
+                    ItemDisplayBinding="{Binding Nombre}"
+                    SelectedItem="{Binding CategoriaSeleccionada, Mode=TwoWay}" />
+
+            </Grid>
+
+            <!-- // ! RÚBRICA 12: Acciones CRUD desde MAUI -->
+            <Grid ColumnDefinitions="*,*,*"
+                  ColumnSpacing="8">
+
+                <Button
+                    Grid.Column="0"
+                    Text="Guardar"
+                    Command="{Binding GuardarCommand}" />
+
+                <!-- // ! RÚBRICA 6: Texto dinámico mediante Data Binding -->
+                <!-- // ! RÚBRICA 12: CREATE o UPDATE desde el mismo comando -->
+                <Button
+                    Text="{Binding TextoGuardar}"
+                    Command="{Binding GuardarCommand}" />
+
+                <Button
+                    Grid.Column="1"
+                    Text="Nuevo"
+                    Command="{Binding NuevoCommand}" />
+
+                <Button
+                    Grid.Column="2"
+                    Text="Eliminar"
+                    IsEnabled="{Binding PuedeEliminar}"
+                    Clicked="OnEliminarClicked" />
+
+            </Grid>
+
+            <ActivityIndicator
+                IsRunning="{Binding EstaOcupado}"
+                IsVisible="{Binding EstaOcupado}" />
+
+            <Label
+                TextColor="DarkOrange"
+                Text="{Binding Mensaje}"
+                LineBreakMode="WordWrap" />
+
+            <Label
+                Text="Productos registrados"
+                FontSize="18"
+                FontAttributes="Bold" />
+
+            <Label
+                Text="Selecciona un producto para editarlo."
+                FontSize="12"
+                TextColor="Gray" />
+
+        </VerticalStackLayout>
+
+        <!-- // ! RÚBRICA 6: ObservableCollection y Data Binding -->
+        <!-- // ! RÚBRICA 7 (PARCIAL): CollectionView y DataTemplate -->
+        <CollectionView
+            Grid.Row="1"
+            ItemsSource="{Binding ListaProductos}"
+            SelectedItem="{Binding ProductoSeleccionado, Mode=TwoWay}"
+            SelectionMode="Single">
+
+            <CollectionView.ItemTemplate>
+
+                <DataTemplate x:DataType="models:ProductoListado">
+
+                    <Border Padding="12" Margin="0,4">
+
+                        <VerticalStackLayout Spacing="4">
+
+                            <Label
+                                Text="{Binding Nombre}"
+                                FontAttributes="Bold"
+                                FontSize="16" />
+
+                            <Label
+                                Text="{Binding Sku, StringFormat='SKU: {0}'}" />
+
+                            <Label
+                                Text="{Binding ProveedorNombre, StringFormat='Proveedor: {0}'}" />
+
+                            <Label
+                                Text="{Binding CategoriaNombre, StringFormat='Categoría: {0}'}" />
+
+                            <Grid ColumnDefinitions="*,Auto">
+
+                                <Label
+                                    Text="{Binding Precio, StringFormat='Precio: {0:C2}'}" />
+
+                                <Label
+                                    Grid.Column="1"
+                                    Text="{Binding Stock, StringFormat='Stock: {0}'}" />
+
+                            </Grid>
+
+                        </VerticalStackLayout>
+
+                    </Border>
+
+                </DataTemplate>
+
+            </CollectionView.ItemTemplate>
+
+            <CollectionView.EmptyView>
+                <Label Text="No hay productos registrados." />
+            </CollectionView.EmptyView>
+
+        </CollectionView>
+
+    </Grid>
+
+</ContentPage>

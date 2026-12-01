@@ -1,45 +1,35 @@
-﻿using DataBridge.Data.Entities;
-using DataBridge.Data.Persistence;
-using Microsoft.EntityFrameworkCore;
-
-namespace DataBridge_TP;
+﻿namespace DataBridge_TP;
 
 public partial class MainPage : ContentPage
 {
-    private readonly IDbContextFactory<DataBridgeContext> _factory;
-
-    public MainPage(IDbContextFactory<DataBridgeContext> factory)
+    public MainPage()
     {
         InitializeComponent();
-        _factory = factory;
     }
 
-    private async void OnProbarConexionClicked(
-        object sender, EventArgs e)
+    // ! RÚBRICA 7 (PARCIAL): Navegación Shell hacia proveedores.
+    private async void OnProveedoresClicked(object sender, EventArgs e)
     {
-        BtnConexion.IsEnabled = false;
-        LblResultado.Text = "Conectando a SQL Server...";
-
-        try
-        {
-            await using var db =
-                await _factory.CreateDbContextAsync();
-
-            int total = await db.Set<Proveedores>()
-                .CountAsync();
-
-            LblResultado.Text =
-                $"Conexión correcta.\n" +
-                $"Proveedores registrados: {total}";
-        }
-        catch (Exception ex)
-        {
-            LblResultado.Text =
-                $"Error de conexión:\n{ex.GetBaseException().Message}";
-        }
-        finally
-        {
-            BtnConexion.IsEnabled = true;
-        }
+        await Shell.Current.GoToAsync("proveedores");
     }
+
+    // ! RÚBRICA 7 (PARCIAL): Navegación Shell hacia categorías.
+    private async void OnCategoriasClicked(object sender, EventArgs e)
+    {
+        await Shell.Current.GoToAsync("categorias");
+    }
+
+    // ! RÚBRICA 7 (PARCIAL): Navegación Shell hacia productos.
+    private async void OnProductosClicked(object sender, EventArgs e)
+    {
+        await Shell.Current.GoToAsync("productos");
+    }
+
+
+    // ! RÚBRICA 7 (PARCIAL): Acceso al módulo de importación.
+    private async void OnImportacionesClicked(object sender, EventArgs e)
+    {
+        await Shell.Current.GoToAsync("importaciones");
+    }
+
 }
