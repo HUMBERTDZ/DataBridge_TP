@@ -6,6 +6,10 @@ using Microsoft.EntityFrameworkCore;
 
 namespace DataBridge_TP.Importacion.Servicios;
 
+/// <summary>
+/// Coordina el procesamiento de una importación: crea el lote, comprueba categorías y SKU, valida filas en paralelo, reporta progreso y guarda resultados en SQL Server.
+/// También consulta el historial y el detalle de los lotes.
+/// </summary>
 public sealed class ServicioLotes
 {
     private readonly IDbContextFactory<DataBridgeContext> _factory;

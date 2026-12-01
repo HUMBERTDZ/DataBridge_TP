@@ -1,0 +1,388 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Productos>
+  <Producto>
+    <Nombre>Cámara de vigilancia Plus modelo 000001</Nombre>
+    <Sku>TESTXML-OK-0001</Sku>
+    <Precio>602.56</Precio>
+    <Stock>72</Stock>
+    <Categoria>Seguridad</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Unidad SSD Eco modelo 000002</Nombre>
+    <Sku>TESTXML-OK-0002</Sku>
+    <Precio>794.73</Precio>
+    <Stock>143</Stock>
+    <Categoria>Almacenamiento</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Controlador digital Max modelo 000003</Nombre>
+    <Sku>TESTXML-OK-0003</Sku>
+    <Precio>986.90</Precio>
+    <Stock>214</Stock>
+    <Categoria>Electrónica</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Proyector portátil Ultra modelo 000004</Nombre>
+    <Sku>TESTXML-OK-0004</Sku>
+    <Precio>1179.07</Precio>
+    <Stock>285</Stock>
+    <Categoria>Video</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Laptop empresarial Compacto modelo 000005</Nombre>
+    <Sku>TESTXML-OK-0005</Sku>
+    <Precio>1371.24</Precio>
+    <Stock>356</Stock>
+    <Categoria>Cómputo</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Teléfono IP Estándar modelo 000006</Nombre>
+    <Sku>TESTXML-OK-0006</Sku>
+    <Precio>1563.41</Precio>
+    <Stock>427</Stock>
+    <Categoria>Telefonía</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Switch administrable Premium modelo 000007</Nombre>
+    <Sku>TESTXML-OK-0007</Sku>
+    <Precio>1755.58</Precio>
+    <Stock>498</Stock>
+    <Categoria>Redes</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Regulador de voltaje Pro modelo 000008</Nombre>
+    <Sku>TESTXML-OK-0008</Sku>
+    <Precio>1947.75</Precio>
+    <Stock>569</Stock>
+    <Categoria>Energía</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Micrófono USB Plus modelo 000009</Nombre>
+    <Sku>TESTXML-OK-0009</Sku>
+    <Precio>2139.92</Precio>
+    <Stock>640</Stock>
+    <Categoria>Audio</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Soporte ajustable Eco modelo 000010</Nombre>
+    <Sku>TESTXML-OK-0010</Sku>
+    <Precio>2332.09</Precio>
+    <Stock>711</Stock>
+    <Categoria>Accesorios</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Escáner documental Max modelo 000011</Nombre>
+    <Sku>TESTXML-OK-0011</Sku>
+    <Precio>2524.26</Precio>
+    <Stock>782</Stock>
+    <Categoria>Impresión</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Organizador de escritorio Ultra modelo 000012</Nombre>
+    <Sku>TESTXML-OK-0012</Sku>
+    <Precio>2716.43</Precio>
+    <Stock>853</Stock>
+    <Categoria>Oficina</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Sensor de movimiento Compacto modelo 000013</Nombre>
+    <Sku>TESTXML-OK-0013</Sku>
+    <Precio>2908.60</Precio>
+    <Stock>924</Stock>
+    <Categoria>Seguridad</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Memoria USB Estándar modelo 000014</Nombre>
+    <Sku>TESTXML-OK-0014</Sku>
+    <Precio>3100.77</Precio>
+    <Stock>995</Stock>
+    <Categoria>Almacenamiento</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Adaptador multifunción Premium modelo 000015</Nombre>
+    <Sku>TESTXML-OK-0015</Sku>
+    <Precio>3292.94</Precio>
+    <Stock>1066</Stock>
+    <Categoria>Electrónica</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Capturadora HDMI Pro modelo 000016</Nombre>
+    <Sku>TESTXML-OK-0016</Sku>
+    <Precio>3485.11</Precio>
+    <Stock>1137</Stock>
+    <Categoria>Video</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Teclado mecánico Plus modelo 000017</Nombre>
+    <Sku>TESTXML-OK-0017</Sku>
+    <Precio>3677.28</Precio>
+    <Stock>1208</Stock>
+    <Categoria>Cómputo</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Base de carga móvil Eco modelo 000018</Nombre>
+    <Sku>TESTXML-OK-0018</Sku>
+    <Precio>3869.45</Precio>
+    <Stock>1279</Stock>
+    <Categoria>Telefonía</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Punto de acceso WiFi Max modelo 000019</Nombre>
+    <Sku>TESTXML-OK-0019</Sku>
+    <Precio>4061.62</Precio>
+    <Stock>1350</Stock>
+    <Categoria>Redes</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Batería recargable Ultra modelo 000020</Nombre>
+    <Sku>TESTXML-OK-0020</Sku>
+    <Precio>4253.79</Precio>
+    <Stock>1421</Stock>
+    <Categoria>Energía</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Interfaz de audio Compacto modelo 000021</Nombre>
+    <Sku>TESTXML-OK-0021</Sku>
+    <Precio>4445.96</Precio>
+    <Stock>1492</Stock>
+    <Categoria>Audio</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Cable USB-C Estándar modelo 000022</Nombre>
+    <Sku>TESTXML-OK-0022</Sku>
+    <Precio>4638.13</Precio>
+    <Stock>62</Stock>
+    <Categoria>Accesorios</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Etiquetadora térmica Premium modelo 000023</Nombre>
+    <Sku>TESTXML-OK-0023</Sku>
+    <Precio>4830.30</Precio>
+    <Stock>133</Stock>
+    <Categoria>Impresión</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Lámpara de escritorio Pro modelo 000024</Nombre>
+    <Sku>TESTXML-OK-0024</Sku>
+    <Precio>5022.47</Precio>
+    <Stock>204</Stock>
+    <Categoria>Oficina</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Alarma inalámbrica Plus modelo 000025</Nombre>
+    <Sku>TESTXML-OK-0025</Sku>
+    <Precio>5214.64</Precio>
+    <Stock>275</Stock>
+    <Categoria>Seguridad</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Tarjeta microSD Eco modelo 000026</Nombre>
+    <Sku>TESTXML-OK-0026</Sku>
+    <Precio>5406.81</Precio>
+    <Stock>346</Stock>
+    <Categoria>Almacenamiento</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Módulo electrónico Max modelo 000027</Nombre>
+    <Sku>TESTXML-OK-0027</Sku>
+    <Precio>5598.98</Precio>
+    <Stock>417</Stock>
+    <Categoria>Electrónica</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Soporte para monitor Ultra modelo 000028</Nombre>
+    <Sku>TESTXML-OK-0028</Sku>
+    <Precio>5791.15</Precio>
+    <Stock>488</Stock>
+    <Categoria>Video</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Monitor profesional Compacto modelo 000029</Nombre>
+    <Sku>TESTXML-OK-0029</Sku>
+    <Precio>5983.32</Precio>
+    <Stock>559</Stock>
+    <Categoria>Cómputo</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Estación de conferencia Estándar modelo 000030</Nombre>
+    <Sku>TESTXML-OK-0030</Sku>
+    <Precio>6175.49</Precio>
+    <Stock>630</Stock>
+    <Categoria>Telefonía</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Repetidor de señal Premium modelo 000031</Nombre>
+    <Sku>TESTXML-OK-0031</Sku>
+    <Precio>6367.66</Precio>
+    <Stock>701</Stock>
+    <Categoria>Redes</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Inversor de corriente Pro modelo 000032</Nombre>
+    <Sku>TESTXML-OK-0032</Sku>
+    <Precio>6559.83</Precio>
+    <Stock>772</Stock>
+    <Categoria>Energía</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Barra de sonido Plus modelo 000033</Nombre>
+    <Sku>TESTXML-OK-0033</Sku>
+    <Precio>6752.00</Precio>
+    <Stock>843</Stock>
+    <Categoria>Audio</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Hub multipuerto Eco modelo 000034</Nombre>
+    <Sku>TESTXML-OK-0034</Sku>
+    <Precio>6944.17</Precio>
+    <Stock>914</Stock>
+    <Categoria>Accesorios</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Impresora láser Max modelo 000035</Nombre>
+    <Sku>TESTXML-OK-0035</Sku>
+    <Precio>7136.34</Precio>
+    <Stock>985</Stock>
+    <Categoria>Impresión</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Silla ergonómica Ultra modelo 000036</Nombre>
+    <Sku>TESTXML-OK-0036</Sku>
+    <Precio>7328.51</Precio>
+    <Stock>1056</Stock>
+    <Categoria>Oficina</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Cámara de vigilancia Compacto modelo 000037</Nombre>
+    <Sku>TESTXML-OK-0037</Sku>
+    <Precio>7520.68</Precio>
+    <Stock>1127</Stock>
+    <Categoria>Seguridad</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Unidad SSD Estándar modelo 000038</Nombre>
+    <Sku>TESTXML-OK-0038</Sku>
+    <Precio>7712.85</Precio>
+    <Stock>1198</Stock>
+    <Categoria>Almacenamiento</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Controlador digital Premium modelo 000039</Nombre>
+    <Sku>TESTXML-OK-0039</Sku>
+    <Precio>7905.02</Precio>
+    <Stock>1269</Stock>
+    <Categoria>Electrónica</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Proyector portátil Pro modelo 000040</Nombre>
+    <Sku>TESTXML-OK-0040</Sku>
+    <Precio>8097.19</Precio>
+    <Stock>1340</Stock>
+    <Categoria>Video</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre></Nombre>
+    <Sku>TESTXML-ERR-0301</Sku>
+    <Precio>58253.56</Precio>
+    <Stock>358</Stock>
+    <Categoria>Seguridad</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN</Nombre>
+    <Sku>TESTXML-ERR-0302</Sku>
+    <Precio>58445.73</Precio>
+    <Stock>429</Stock>
+    <Categoria>Almacenamiento</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Módulo electrónico Premium modelo 000303</Nombre>
+    <Sku></Sku>
+    <Precio>58637.90</Precio>
+    <Stock>500</Stock>
+    <Categoria>Electrónica</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Pantalla LED Pro modelo 000304</Nombre>
+    <Sku>SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS</Sku>
+    <Precio>58830.07</Precio>
+    <Stock>571</Stock>
+    <Categoria>Video</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Memoria RAM Plus modelo 000305</Nombre>
+    <Sku>TESTXML-ERR-0305</Sku>
+    <Precio>-19.50</Precio>
+    <Stock>642</Stock>
+    <Categoria>Cómputo</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Cargador rápido Eco modelo 000306</Nombre>
+    <Sku>TESTXML-ERR-0306</Sku>
+    <Precio>125.999</Precio>
+    <Stock>713</Stock>
+    <Categoria>Telefonía</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Cable de red Cat6 Max modelo 000307</Nombre>
+    <Sku>TESTXML-ERR-0307</Sku>
+    <Precio>abc</Precio>
+    <Stock>784</Stock>
+    <Categoria>Redes</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Inversor de corriente Ultra modelo 000308</Nombre>
+    <Sku>TESTXML-ERR-0308</Sku>
+    <Precio>10000000000.00</Precio>
+    <Stock>855</Stock>
+    <Categoria>Energía</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Barra de sonido Compacto modelo 000309</Nombre>
+    <Sku>TESTXML-ERR-0309</Sku>
+    <Precio>59790.92</Precio>
+    <Stock>-4</Stock>
+    <Categoria>Audio</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Hub multipuerto Estándar modelo 000310</Nombre>
+    <Sku>TESTXML-ERR-0310</Sku>
+    <Precio>59983.09</Precio>
+    <Stock>diez</Stock>
+    <Categoria>Accesorios</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Impresora de etiquetas Premium modelo 000311</Nombre>
+    <Sku>TESTXML-ERR-0311</Sku>
+    <Precio>60175.26</Precio>
+    <Stock>1068</Stock>
+    <Categoria></Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Calculadora científica Pro modelo 000312</Nombre>
+    <Sku>TESTXML-ERR-0312</Sku>
+    <Precio>60367.43</Precio>
+    <Stock>1139</Stock>
+    <Categoria>CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Detector de humo Plus modelo 000313</Nombre>
+    <Sku>TESTXML-ERR-0313</Sku>
+    <Precio>60559.60</Precio>
+    <Stock>1210</Stock>
+    <Categoria>CategoriaNoRegistrada</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>SKU repetido dentro del archivo</Nombre>
+    <Sku>TESTXML-OK-0001</Sku>
+    <Precio>60751.77</Precio>
+    <Stock>1281</Stock>
+    <Categoria>Almacenamiento</Categoria>
+  </Producto>
+  <Producto>
+    <Nombre>Controlador digital Max modelo 000315</Nombre>
+    <Sku>TESTXML-ERR-0315</Sku>
+    <Precio></Precio>
+    <Stock>1352</Stock>
+    <Categoria>Electrónica</Categoria>
+  </Producto>
+</Productos>

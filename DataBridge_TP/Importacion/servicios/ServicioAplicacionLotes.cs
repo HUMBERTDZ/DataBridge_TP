@@ -15,6 +15,9 @@ public sealed record ResultadoAplicacionLote(
     int Insertados,
     int Actualizados);
 
+/// <summary>
+/// Incorpora los registros válidos al catálogo. Inserta productos nuevos, actualiza los existentes, relaciona cada detalle con su producto y cambia el lote a APLICADO mediante una transacción.
+/// </summary>
 public sealed class ServicioAplicacionLotes
 {
     private readonly IDbContextFactory<DataBridgeContext> _factory;

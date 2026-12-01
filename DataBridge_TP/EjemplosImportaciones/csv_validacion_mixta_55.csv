@@ -1,0 +1,56 @@
+﻿Nombre,Sku,Precio,Stock,Categoria
+Impresora láser Plus modelo 000001,TESTCSV-OK-0001,602.56,72,Impresión
+Silla ergonómica Eco modelo 000002,TESTCSV-OK-0002,794.73,143,Oficina
+Cámara de vigilancia Max modelo 000003,TESTCSV-OK-0003,986.90,214,Seguridad
+Unidad SSD Ultra modelo 000004,TESTCSV-OK-0004,1179.07,285,Almacenamiento
+Controlador digital Compacto modelo 000005,TESTCSV-OK-0005,1371.24,356,Electrónica
+Proyector portátil Estándar modelo 000006,TESTCSV-OK-0006,1563.41,427,Video
+Mini PC Premium modelo 000007,TESTCSV-OK-0007,1755.58,498,Cómputo
+Auricular manos libres Pro modelo 000008,TESTCSV-OK-0008,1947.75,569,Telefonía
+Switch administrable Plus modelo 000009,TESTCSV-OK-0009,2139.92,640,Redes
+Regulador de voltaje Eco modelo 000010,TESTCSV-OK-0010,2332.09,711,Energía
+Micrófono USB Max modelo 000011,TESTCSV-OK-0011,2524.26,782,Audio
+Soporte ajustable Ultra modelo 000012,TESTCSV-OK-0012,2716.43,853,Accesorios
+Escáner documental Compacto modelo 000013,TESTCSV-OK-0013,2908.60,924,Impresión
+Destructora de papel Estándar modelo 000014,TESTCSV-OK-0014,3100.77,995,Oficina
+Cerradura electrónica Premium modelo 000015,TESTCSV-OK-0015,3292.94,1066,Seguridad
+Memoria USB Pro modelo 000016,TESTCSV-OK-0016,3485.11,1137,Almacenamiento
+Adaptador multifunción Plus modelo 000017,TESTCSV-OK-0017,3677.28,1208,Electrónica
+Capturadora HDMI Eco modelo 000018,TESTCSV-OK-0018,3869.45,1279,Video
+Teclado mecánico Max modelo 000019,TESTCSV-OK-0019,4061.62,1350,Cómputo
+Base de carga móvil Ultra modelo 000020,TESTCSV-OK-0020,4253.79,1421,Telefonía
+Cable de red Cat6 Compacto modelo 000021,TESTCSV-OK-0021,4445.96,1492,Redes
+Supresor de picos Estándar modelo 000022,TESTCSV-OK-0022,4638.13,62,Energía
+Interfaz de audio Premium modelo 000023,TESTCSV-OK-0023,4830.30,133,Audio
+Cable USB-C Pro modelo 000024,TESTCSV-OK-0024,5022.47,204,Accesorios
+Etiquetadora térmica Plus modelo 000025,TESTCSV-OK-0025,5214.64,275,Impresión
+Lámpara de escritorio Eco modelo 000026,TESTCSV-OK-0026,5406.81,346,Oficina
+Alarma inalámbrica Max modelo 000027,TESTCSV-OK-0027,5598.98,417,Seguridad
+Servidor NAS Ultra modelo 000028,TESTCSV-OK-0028,5791.15,488,Almacenamiento
+Estación de carga Compacto modelo 000029,TESTCSV-OK-0029,5983.32,559,Electrónica
+Soporte para monitor Estándar modelo 000030,TESTCSV-OK-0030,6175.49,630,Video
+Monitor profesional Premium modelo 000031,TESTCSV-OK-0031,6367.66,701,Cómputo
+Estación de conferencia Pro modelo 000032,TESTCSV-OK-0032,6559.83,772,Telefonía
+Repetidor de señal Plus modelo 000033,TESTCSV-OK-0033,6752.00,843,Redes
+Inversor de corriente Eco modelo 000034,TESTCSV-OK-0034,6944.17,914,Energía
+Audífonos Bluetooth Max modelo 000035,TESTCSV-OK-0035,7136.34,985,Audio
+Mouse inalámbrico Ultra modelo 000036,TESTCSV-OK-0036,7328.51,1056,Accesorios
+Impresora láser Compacto modelo 000037,TESTCSV-OK-0037,7520.68,1127,Impresión
+Silla ergonómica Estándar modelo 000038,TESTCSV-OK-0038,7712.85,1198,Oficina
+Cámara de vigilancia Premium modelo 000039,TESTCSV-OK-0039,7905.02,1269,Seguridad
+Unidad SSD Pro modelo 000040,TESTCSV-OK-0040,8097.19,1340,Almacenamiento
+,TESTCSV-ERR-0301,58253.56,358,Impresión
+NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN,TESTCSV-ERR-0302,58445.73,429,Oficina
+Alarma inalámbrica Premium modelo 000303,,58637.90,500,Seguridad
+Tarjeta microSD Pro modelo 000304,SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS,58830.07,571,Almacenamiento
+Módulo electrónico Plus modelo 000305,TESTCSV-ERR-0305,-19.50,642,Electrónica
+Pantalla LED Eco modelo 000306,TESTCSV-ERR-0306,125.999,713,Video
+Memoria RAM Max modelo 000307,TESTCSV-ERR-0307,abc,784,Cómputo
+Estación de conferencia Ultra modelo 000308,TESTCSV-ERR-0308,10000000000.00,855,Telefonía
+Repetidor de señal Compacto modelo 000309,TESTCSV-ERR-0309,59790.92,-4,Redes
+Inversor de corriente Estándar modelo 000310,TESTCSV-ERR-0310,59983.09,diez,Energía
+Barra de sonido Premium modelo 000311,TESTCSV-ERR-0311,60175.26,1068,
+Hub multipuerto Pro modelo 000312,TESTCSV-ERR-0312,60367.43,1139,CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC
+Impresora de etiquetas Plus modelo 000313,TESTCSV-ERR-0313,60559.60,1210,CategoriaNoRegistrada
+SKU repetido dentro del archivo,TESTCSV-OK-0001,60751.77,1281,Oficina
+Cámara de vigilancia Max modelo 000315,TESTCSV-ERR-0315,,1352,Seguridad

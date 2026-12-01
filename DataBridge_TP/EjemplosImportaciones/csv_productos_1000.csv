@@ -1,0 +1,1001 @@
+﻿Nombre,Sku,Precio,Stock,Categoria
+Impresora láser Plus modelo 000001,CSV01K-000001,602.56,72,Impresión
+Silla ergonómica Eco modelo 000002,CSV01K-000002,794.73,143,Oficina
+Cámara de vigilancia Max modelo 000003,CSV01K-000003,986.90,214,Seguridad
+Unidad SSD Ultra modelo 000004,CSV01K-000004,1179.07,285,Almacenamiento
+Controlador digital Compacto modelo 000005,CSV01K-000005,1371.24,356,Electrónica
+Proyector portátil Estándar modelo 000006,CSV01K-000006,1563.41,427,Video
+Mini PC Premium modelo 000007,CSV01K-000007,1755.58,498,Cómputo
+Auricular manos libres Pro modelo 000008,CSV01K-000008,1947.75,569,Telefonía
+Switch administrable Plus modelo 000009,CSV01K-000009,2139.92,640,Redes
+Regulador de voltaje Eco modelo 000010,CSV01K-000010,2332.09,711,Energía
+Micrófono USB Max modelo 000011,CSV01K-000011,2524.26,782,Audio
+Soporte ajustable Ultra modelo 000012,CSV01K-000012,2716.43,853,Accesorios
+Escáner documental Compacto modelo 000013,CSV01K-000013,2908.60,924,Impresión
+Destructora de papel Estándar modelo 000014,CSV01K-000014,3100.77,995,Oficina
+Cerradura electrónica Premium modelo 000015,CSV01K-000015,3292.94,1066,Seguridad
+Memoria USB Pro modelo 000016,CSV01K-000016,3485.11,1137,Almacenamiento
+Adaptador multifunción Plus modelo 000017,CSV01K-000017,3677.28,1208,Electrónica
+Capturadora HDMI Eco modelo 000018,CSV01K-000018,3869.45,1279,Video
+Teclado mecánico Max modelo 000019,CSV01K-000019,4061.62,1350,Cómputo
+Base de carga móvil Ultra modelo 000020,CSV01K-000020,4253.79,1421,Telefonía
+Cable de red Cat6 Compacto modelo 000021,CSV01K-000021,4445.96,1492,Redes
+Supresor de picos Estándar modelo 000022,CSV01K-000022,4638.13,62,Energía
+Interfaz de audio Premium modelo 000023,CSV01K-000023,4830.30,133,Audio
+Cable USB-C Pro modelo 000024,CSV01K-000024,5022.47,204,Accesorios
+Etiquetadora térmica Plus modelo 000025,CSV01K-000025,5214.64,275,Impresión
+Lámpara de escritorio Eco modelo 000026,CSV01K-000026,5406.81,346,Oficina
+Alarma inalámbrica Max modelo 000027,CSV01K-000027,5598.98,417,Seguridad
+Servidor NAS Ultra modelo 000028,CSV01K-000028,5791.15,488,Almacenamiento
+Estación de carga Compacto modelo 000029,CSV01K-000029,5983.32,559,Electrónica
+Soporte para monitor Estándar modelo 000030,CSV01K-000030,6175.49,630,Video
+Monitor profesional Premium modelo 000031,CSV01K-000031,6367.66,701,Cómputo
+Estación de conferencia Pro modelo 000032,CSV01K-000032,6559.83,772,Telefonía
+Repetidor de señal Plus modelo 000033,CSV01K-000033,6752.00,843,Redes
+Inversor de corriente Eco modelo 000034,CSV01K-000034,6944.17,914,Energía
+Audífonos Bluetooth Max modelo 000035,CSV01K-000035,7136.34,985,Audio
+Mouse inalámbrico Ultra modelo 000036,CSV01K-000036,7328.51,1056,Accesorios
+Impresora láser Compacto modelo 000037,CSV01K-000037,7520.68,1127,Impresión
+Silla ergonómica Estándar modelo 000038,CSV01K-000038,7712.85,1198,Oficina
+Cámara de vigilancia Premium modelo 000039,CSV01K-000039,7905.02,1269,Seguridad
+Unidad SSD Pro modelo 000040,CSV01K-000040,8097.19,1340,Almacenamiento
+Controlador digital Plus modelo 000041,CSV01K-000041,8289.36,1411,Electrónica
+Cámara web HD Eco modelo 000042,CSV01K-000042,8481.53,1482,Video
+Mini PC Max modelo 000043,CSV01K-000043,8673.70,52,Cómputo
+Auricular manos libres Ultra modelo 000044,CSV01K-000044,8865.87,123,Telefonía
+Switch administrable Compacto modelo 000045,CSV01K-000045,9058.04,194,Redes
+Regulador de voltaje Estándar modelo 000046,CSV01K-000046,9250.21,265,Energía
+Micrófono USB Premium modelo 000047,CSV01K-000047,9442.38,336,Audio
+Soporte ajustable Pro modelo 000048,CSV01K-000048,9634.55,407,Accesorios
+Tóner compatible Plus modelo 000049,CSV01K-000049,9826.72,478,Impresión
+Destructora de papel Eco modelo 000050,CSV01K-000050,10018.89,549,Oficina
+Cerradura electrónica Max modelo 000051,CSV01K-000051,10211.06,620,Seguridad
+Memoria USB Ultra modelo 000052,CSV01K-000052,10403.23,691,Almacenamiento
+Adaptador multifunción Compacto modelo 000053,CSV01K-000053,10595.40,762,Electrónica
+Capturadora HDMI Estándar modelo 000054,CSV01K-000054,10787.57,833,Video
+Teclado mecánico Premium modelo 000055,CSV01K-000055,10979.74,904,Cómputo
+Cargador rápido Pro modelo 000056,CSV01K-000056,11171.91,975,Telefonía
+Cable de red Cat6 Plus modelo 000057,CSV01K-000057,11364.08,1046,Redes
+Supresor de picos Eco modelo 000058,CSV01K-000058,11556.25,1117,Energía
+Interfaz de audio Max modelo 000059,CSV01K-000059,11748.42,1188,Audio
+Cable USB-C Ultra modelo 000060,CSV01K-000060,11940.59,1259,Accesorios
+Etiquetadora térmica Compacto modelo 000061,CSV01K-000061,12132.76,1330,Impresión
+Lámpara de escritorio Estándar modelo 000062,CSV01K-000062,12324.93,1401,Oficina
+Detector de humo Premium modelo 000063,CSV01K-000063,12517.10,1472,Seguridad
+Servidor NAS Pro modelo 000064,CSV01K-000064,12709.27,42,Almacenamiento
+Estación de carga Plus modelo 000065,CSV01K-000065,12901.44,113,Electrónica
+Soporte para monitor Eco modelo 000066,CSV01K-000066,13093.61,184,Video
+Monitor profesional Max modelo 000067,CSV01K-000067,13285.78,255,Cómputo
+Estación de conferencia Ultra modelo 000068,CSV01K-000068,13477.95,326,Telefonía
+Repetidor de señal Compacto modelo 000069,CSV01K-000069,13670.12,397,Redes
+No-break UPS Estándar modelo 000070,CSV01K-000070,13862.29,468,Energía
+Audífonos Bluetooth Premium modelo 000071,CSV01K-000071,14054.46,539,Audio
+Mouse inalámbrico Pro modelo 000072,CSV01K-000072,14246.63,610,Accesorios
+Impresora láser Plus modelo 000073,CSV01K-000073,14438.80,681,Impresión
+Silla ergonómica Eco modelo 000074,CSV01K-000074,14630.97,752,Oficina
+Cámara de vigilancia Max modelo 000075,CSV01K-000075,14823.14,823,Seguridad
+Unidad SSD Ultra modelo 000076,CSV01K-000076,15015.31,894,Almacenamiento
+Sensor inteligente Compacto modelo 000077,CSV01K-000077,15207.48,965,Electrónica
+Cámara web HD Estándar modelo 000078,CSV01K-000078,15399.65,1036,Video
+Mini PC Premium modelo 000079,CSV01K-000079,15591.82,1107,Cómputo
+Auricular manos libres Pro modelo 000080,CSV01K-000080,15783.99,1178,Telefonía
+Switch administrable Plus modelo 000081,CSV01K-000081,15976.16,1249,Redes
+Regulador de voltaje Eco modelo 000082,CSV01K-000082,16168.33,1320,Energía
+Micrófono USB Max modelo 000083,CSV01K-000083,16360.50,1391,Audio
+Funda protectora Ultra modelo 000084,CSV01K-000084,16552.67,1462,Accesorios
+Tóner compatible Compacto modelo 000085,CSV01K-000085,16744.84,32,Impresión
+Destructora de papel Estándar modelo 000086,CSV01K-000086,16937.01,103,Oficina
+Cerradura electrónica Premium modelo 000087,CSV01K-000087,17129.18,174,Seguridad
+Memoria USB Pro modelo 000088,CSV01K-000088,17321.35,245,Almacenamiento
+Adaptador multifunción Plus modelo 000089,CSV01K-000089,17513.52,316,Electrónica
+Capturadora HDMI Eco modelo 000090,CSV01K-000090,17705.69,387,Video
+Memoria RAM Max modelo 000091,CSV01K-000091,17897.86,458,Cómputo
+Cargador rápido Ultra modelo 000092,CSV01K-000092,18090.03,529,Telefonía
+Cable de red Cat6 Compacto modelo 000093,CSV01K-000093,18282.20,600,Redes
+Supresor de picos Estándar modelo 000094,CSV01K-000094,18474.37,671,Energía
+Interfaz de audio Premium modelo 000095,CSV01K-000095,18666.54,742,Audio
+Cable USB-C Pro modelo 000096,CSV01K-000096,18858.71,813,Accesorios
+Etiquetadora térmica Plus modelo 000097,CSV01K-000097,19050.88,884,Impresión
+Calculadora científica Eco modelo 000098,CSV01K-000098,19243.05,955,Oficina
+Detector de humo Max modelo 000099,CSV01K-000099,19435.22,1026,Seguridad
+Servidor NAS Ultra modelo 000100,CSV01K-000100,19627.39,1097,Almacenamiento
+Estación de carga Compacto modelo 000101,CSV01K-000101,19819.56,1168,Electrónica
+Soporte para monitor Estándar modelo 000102,CSV01K-000102,20011.73,1239,Video
+Monitor profesional Premium modelo 000103,CSV01K-000103,20203.90,1310,Cómputo
+Estación de conferencia Pro modelo 000104,CSV01K-000104,20396.07,1381,Telefonía
+Router de alto rendimiento Plus modelo 000105,CSV01K-000105,20588.24,1452,Redes
+No-break UPS Eco modelo 000106,CSV01K-000106,20780.41,22,Energía
+Audífonos Bluetooth Max modelo 000107,CSV01K-000107,20972.58,93,Audio
+Mouse inalámbrico Ultra modelo 000108,CSV01K-000108,21164.75,164,Accesorios
+Impresora láser Compacto modelo 000109,CSV01K-000109,21356.92,235,Impresión
+Silla ergonómica Estándar modelo 000110,CSV01K-000110,21549.09,306,Oficina
+Cámara de vigilancia Premium modelo 000111,CSV01K-000111,21741.26,377,Seguridad
+Disco duro externo Pro modelo 000112,CSV01K-000112,21933.43,448,Almacenamiento
+Sensor inteligente Plus modelo 000113,CSV01K-000113,22125.60,519,Electrónica
+Cámara web HD Eco modelo 000114,CSV01K-000114,22317.77,590,Video
+Mini PC Max modelo 000115,CSV01K-000115,22509.94,661,Cómputo
+Auricular manos libres Ultra modelo 000116,CSV01K-000116,22702.11,732,Telefonía
+Switch administrable Compacto modelo 000117,CSV01K-000117,22894.28,803,Redes
+Regulador de voltaje Estándar modelo 000118,CSV01K-000118,23086.45,874,Energía
+Bocinas estéreo Premium modelo 000119,CSV01K-000119,23278.62,945,Audio
+Funda protectora Pro modelo 000120,CSV01K-000120,23470.79,1016,Accesorios
+Tóner compatible Plus modelo 000121,CSV01K-000121,23662.96,1087,Impresión
+Destructora de papel Eco modelo 000122,CSV01K-000122,23855.13,1158,Oficina
+Cerradura electrónica Max modelo 000123,CSV01K-000123,24047.30,1229,Seguridad
+Memoria USB Ultra modelo 000124,CSV01K-000124,24239.47,1300,Almacenamiento
+Adaptador multifunción Compacto modelo 000125,CSV01K-000125,24431.64,1371,Electrónica
+Pantalla LED Estándar modelo 000126,CSV01K-000126,24623.81,1442,Video
+Memoria RAM Premium modelo 000127,CSV01K-000127,24815.98,12,Cómputo
+Cargador rápido Pro modelo 000128,CSV01K-000128,25008.15,83,Telefonía
+Cable de red Cat6 Plus modelo 000129,CSV01K-000129,25200.32,154,Redes
+Supresor de picos Eco modelo 000130,CSV01K-000130,25392.49,225,Energía
+Interfaz de audio Max modelo 000131,CSV01K-000131,25584.66,296,Audio
+Cable USB-C Ultra modelo 000132,CSV01K-000132,25776.83,367,Accesorios
+Impresora de etiquetas Compacto modelo 000133,CSV01K-000133,25969.00,438,Impresión
+Calculadora científica Estándar modelo 000134,CSV01K-000134,26161.17,509,Oficina
+Detector de humo Premium modelo 000135,CSV01K-000135,26353.34,580,Seguridad
+Servidor NAS Pro modelo 000136,CSV01K-000136,26545.51,651,Almacenamiento
+"Estación de carga Plus modelo 000137, edición especial",CSV01K-000137,26737.68,722,Electrónica
+Soporte para monitor Eco modelo 000138,CSV01K-000138,26929.85,793,Video
+Monitor profesional Max modelo 000139,CSV01K-000139,27122.02,864,Cómputo
+Teléfono IP Ultra modelo 000140,CSV01K-000140,27314.19,935,Telefonía
+Router de alto rendimiento Compacto modelo 000141,CSV01K-000141,27506.36,1006,Redes
+No-break UPS Estándar modelo 000142,CSV01K-000142,27698.53,1077,Energía
+Audífonos Bluetooth Premium modelo 000143,CSV01K-000143,27890.70,1148,Audio
+Mouse inalámbrico Pro modelo 000144,CSV01K-000144,28082.87,1219,Accesorios
+Impresora láser Plus modelo 000145,CSV01K-000145,28275.04,1290,Impresión
+Silla ergonómica Eco modelo 000146,CSV01K-000146,28467.21,1361,Oficina
+Sensor de movimiento Max modelo 000147,CSV01K-000147,28659.38,1432,Seguridad
+Disco duro externo Ultra modelo 000148,CSV01K-000148,28851.55,2,Almacenamiento
+Sensor inteligente Compacto modelo 000149,CSV01K-000149,29043.72,73,Electrónica
+Cámara web HD Estándar modelo 000150,CSV01K-000150,29235.89,144,Video
+Mini PC Premium modelo 000151,CSV01K-000151,29428.06,215,Cómputo
+Auricular manos libres Pro modelo 000152,CSV01K-000152,29620.23,286,Telefonía
+Switch administrable Plus modelo 000153,CSV01K-000153,29812.40,357,Redes
+Batería recargable Eco modelo 000154,CSV01K-000154,30004.57,428,Energía
+Bocinas estéreo Max modelo 000155,CSV01K-000155,30196.74,499,Audio
+Funda protectora Ultra modelo 000156,CSV01K-000156,30388.91,570,Accesorios
+Tóner compatible Compacto modelo 000157,CSV01K-000157,30581.08,641,Impresión
+Destructora de papel Estándar modelo 000158,CSV01K-000158,30773.25,712,Oficina
+Cerradura electrónica Premium modelo 000159,CSV01K-000159,30965.42,783,Seguridad
+Memoria USB Pro modelo 000160,CSV01K-000160,31157.59,854,Almacenamiento
+Módulo electrónico Plus modelo 000161,CSV01K-000161,31349.76,925,Electrónica
+Pantalla LED Eco modelo 000162,CSV01K-000162,31541.93,996,Video
+Memoria RAM Max modelo 000163,CSV01K-000163,31734.10,1067,Cómputo
+Cargador rápido Ultra modelo 000164,CSV01K-000164,31926.27,1138,Telefonía
+Cable de red Cat6 Compacto modelo 000165,CSV01K-000165,32118.44,1209,Redes
+Supresor de picos Estándar modelo 000166,CSV01K-000166,32310.61,1280,Energía
+Interfaz de audio Premium modelo 000167,CSV01K-000167,32502.78,1351,Audio
+Hub multipuerto Pro modelo 000168,CSV01K-000168,32694.95,1422,Accesorios
+Impresora de etiquetas Plus modelo 000169,CSV01K-000169,32887.12,1493,Impresión
+Calculadora científica Eco modelo 000170,CSV01K-000170,33079.29,63,Oficina
+Detector de humo Max modelo 000171,CSV01K-000171,33271.46,134,Seguridad
+Servidor NAS Ultra modelo 000172,CSV01K-000172,33463.63,205,Almacenamiento
+Estación de carga Compacto modelo 000173,CSV01K-000173,33655.80,276,Electrónica
+Soporte para monitor Estándar modelo 000174,CSV01K-000174,33847.97,347,Video
+Laptop empresarial Premium modelo 000175,CSV01K-000175,34040.14,418,Cómputo
+Teléfono IP Pro modelo 000176,CSV01K-000176,34232.31,489,Telefonía
+Router de alto rendimiento Plus modelo 000177,CSV01K-000177,34424.48,560,Redes
+No-break UPS Eco modelo 000178,CSV01K-000178,34616.65,631,Energía
+Audífonos Bluetooth Max modelo 000179,CSV01K-000179,34808.82,702,Audio
+Mouse inalámbrico Ultra modelo 000180,CSV01K-000180,35000.99,773,Accesorios
+Impresora láser Compacto modelo 000181,CSV01K-000181,35193.16,844,Impresión
+Organizador de escritorio Estándar modelo 000182,CSV01K-000182,35385.33,915,Oficina
+Sensor de movimiento Premium modelo 000183,CSV01K-000183,35577.50,986,Seguridad
+Disco duro externo Pro modelo 000184,CSV01K-000184,35769.67,1057,Almacenamiento
+Sensor inteligente Plus modelo 000185,CSV01K-000185,35961.84,1128,Electrónica
+Cámara web HD Eco modelo 000186,CSV01K-000186,36154.01,1199,Video
+Mini PC Max modelo 000187,CSV01K-000187,36346.18,1270,Cómputo
+Auricular manos libres Ultra modelo 000188,CSV01K-000188,36538.35,1341,Telefonía
+Punto de acceso WiFi Compacto modelo 000189,CSV01K-000189,36730.52,1412,Redes
+Batería recargable Estándar modelo 000190,CSV01K-000190,36922.69,1483,Energía
+Bocinas estéreo Premium modelo 000191,CSV01K-000191,37114.86,53,Audio
+Funda protectora Pro modelo 000192,CSV01K-000192,37307.03,124,Accesorios
+Tóner compatible Plus modelo 000193,CSV01K-000193,37499.20,195,Impresión
+Destructora de papel Eco modelo 000194,CSV01K-000194,37691.37,266,Oficina
+Cerradura electrónica Max modelo 000195,CSV01K-000195,37883.54,337,Seguridad
+Tarjeta microSD Ultra modelo 000196,CSV01K-000196,38075.71,408,Almacenamiento
+Módulo electrónico Compacto modelo 000197,CSV01K-000197,38267.88,479,Electrónica
+Pantalla LED Estándar modelo 000198,CSV01K-000198,38460.05,550,Video
+Memoria RAM Premium modelo 000199,CSV01K-000199,38652.22,621,Cómputo
+Cargador rápido Pro modelo 000200,CSV01K-000200,38844.39,692,Telefonía
+Cable de red Cat6 Plus modelo 000201,CSV01K-000201,39036.56,763,Redes
+Supresor de picos Eco modelo 000202,CSV01K-000202,39228.73,834,Energía
+Barra de sonido Max modelo 000203,CSV01K-000203,39420.90,905,Audio
+Hub multipuerto Ultra modelo 000204,CSV01K-000204,39613.07,976,Accesorios
+Impresora de etiquetas Compacto modelo 000205,CSV01K-000205,39805.24,1047,Impresión
+Calculadora científica Estándar modelo 000206,CSV01K-000206,39997.41,1118,Oficina
+Detector de humo Premium modelo 000207,CSV01K-000207,40189.58,1189,Seguridad
+Servidor NAS Pro modelo 000208,CSV01K-000208,40381.75,1260,Almacenamiento
+Estación de carga Plus modelo 000209,CSV01K-000209,40573.92,1331,Electrónica
+Proyector portátil Eco modelo 000210,CSV01K-000210,40766.09,1402,Video
+Laptop empresarial Max modelo 000211,CSV01K-000211,40958.26,1473,Cómputo
+Teléfono IP Ultra modelo 000212,CSV01K-000212,41150.43,43,Telefonía
+Router de alto rendimiento Compacto modelo 000213,CSV01K-000213,41342.60,114,Redes
+No-break UPS Estándar modelo 000214,CSV01K-000214,41534.77,185,Energía
+Audífonos Bluetooth Premium modelo 000215,CSV01K-000215,41726.94,256,Audio
+Mouse inalámbrico Pro modelo 000216,CSV01K-000216,41919.11,327,Accesorios
+Escáner documental Plus modelo 000217,CSV01K-000217,42111.28,398,Impresión
+Organizador de escritorio Eco modelo 000218,CSV01K-000218,42303.45,469,Oficina
+Sensor de movimiento Max modelo 000219,CSV01K-000219,42495.62,540,Seguridad
+Disco duro externo Ultra modelo 000220,CSV01K-000220,42687.79,611,Almacenamiento
+Sensor inteligente Compacto modelo 000221,CSV01K-000221,42879.96,682,Electrónica
+Cámara web HD Estándar modelo 000222,CSV01K-000222,43072.13,753,Video
+Mini PC Premium modelo 000223,CSV01K-000223,43264.30,824,Cómputo
+Base de carga móvil Pro modelo 000224,CSV01K-000224,43456.47,895,Telefonía
+Punto de acceso WiFi Plus modelo 000225,CSV01K-000225,43648.64,966,Redes
+Batería recargable Eco modelo 000226,CSV01K-000226,43840.81,1037,Energía
+Bocinas estéreo Max modelo 000227,CSV01K-000227,44032.98,1108,Audio
+Funda protectora Ultra modelo 000228,CSV01K-000228,44225.15,1179,Accesorios
+Tóner compatible Compacto modelo 000229,CSV01K-000229,44417.32,1250,Impresión
+Destructora de papel Estándar modelo 000230,CSV01K-000230,44609.49,1321,Oficina
+Alarma inalámbrica Premium modelo 000231,CSV01K-000231,44801.66,1392,Seguridad
+Tarjeta microSD Pro modelo 000232,CSV01K-000232,44993.83,1463,Almacenamiento
+Módulo electrónico Plus modelo 000233,CSV01K-000233,45186.00,33,Electrónica
+Pantalla LED Eco modelo 000234,CSV01K-000234,45378.17,104,Video
+Memoria RAM Max modelo 000235,CSV01K-000235,45570.34,175,Cómputo
+Cargador rápido Ultra modelo 000236,CSV01K-000236,45762.51,246,Telefonía
+Cable de red Cat6 Compacto modelo 000237,CSV01K-000237,45954.68,317,Redes
+Inversor de corriente Estándar modelo 000238,CSV01K-000238,46146.85,388,Energía
+Barra de sonido Premium modelo 000239,CSV01K-000239,46339.02,459,Audio
+Hub multipuerto Pro modelo 000240,CSV01K-000240,46531.19,530,Accesorios
+Impresora de etiquetas Plus modelo 000241,CSV01K-000241,46723.36,601,Impresión
+Calculadora científica Eco modelo 000242,CSV01K-000242,46915.53,672,Oficina
+Detector de humo Max modelo 000243,CSV01K-000243,47107.70,743,Seguridad
+Servidor NAS Ultra modelo 000244,CSV01K-000244,47299.87,814,Almacenamiento
+Controlador digital Compacto modelo 000245,CSV01K-000245,47492.04,885,Electrónica
+Proyector portátil Estándar modelo 000246,CSV01K-000246,47684.21,956,Video
+Laptop empresarial Premium modelo 000247,CSV01K-000247,47876.38,1027,Cómputo
+Teléfono IP Pro modelo 000248,CSV01K-000248,48068.55,1098,Telefonía
+Router de alto rendimiento Plus modelo 000249,CSV01K-000249,48260.72,1169,Redes
+No-break UPS Eco modelo 000250,CSV01K-000250,48452.89,1240,Energía
+Audífonos Bluetooth Max modelo 000251,CSV01K-000251,48645.06,1311,Audio
+Soporte ajustable Ultra modelo 000252,CSV01K-000252,48837.23,1382,Accesorios
+Escáner documental Compacto modelo 000253,CSV01K-000253,49029.40,1453,Impresión
+Organizador de escritorio Estándar modelo 000254,CSV01K-000254,49221.57,23,Oficina
+Sensor de movimiento Premium modelo 000255,CSV01K-000255,49413.74,94,Seguridad
+Disco duro externo Pro modelo 000256,CSV01K-000256,49605.91,165,Almacenamiento
+Sensor inteligente Plus modelo 000257,CSV01K-000257,49798.08,236,Electrónica
+Cámara web HD Eco modelo 000258,CSV01K-000258,49990.25,307,Video
+Teclado mecánico Max modelo 000259,CSV01K-000259,50182.42,378,Cómputo
+Base de carga móvil Ultra modelo 000260,CSV01K-000260,50374.59,449,Telefonía
+Punto de acceso WiFi Compacto modelo 000261,CSV01K-000261,50566.76,520,Redes
+Batería recargable Estándar modelo 000262,CSV01K-000262,50758.93,591,Energía
+Bocinas estéreo Premium modelo 000263,CSV01K-000263,50951.10,662,Audio
+Funda protectora Pro modelo 000264,CSV01K-000264,51143.27,733,Accesorios
+Tóner compatible Plus modelo 000265,CSV01K-000265,51335.44,804,Impresión
+Lámpara de escritorio Eco modelo 000266,CSV01K-000266,51527.61,875,Oficina
+Alarma inalámbrica Max modelo 000267,CSV01K-000267,51719.78,946,Seguridad
+Tarjeta microSD Ultra modelo 000268,CSV01K-000268,51911.95,1017,Almacenamiento
+Módulo electrónico Compacto modelo 000269,CSV01K-000269,52104.12,1088,Electrónica
+Pantalla LED Estándar modelo 000270,CSV01K-000270,52296.29,1159,Video
+Memoria RAM Premium modelo 000271,CSV01K-000271,52488.46,1230,Cómputo
+Cargador rápido Pro modelo 000272,CSV01K-000272,52680.63,1301,Telefonía
+Repetidor de señal Plus modelo 000273,CSV01K-000273,52872.80,1372,Redes
+"Inversor de corriente Eco modelo 000274, edición especial",CSV01K-000274,53064.97,1443,Energía
+Barra de sonido Max modelo 000275,CSV01K-000275,53257.14,13,Audio
+Hub multipuerto Ultra modelo 000276,CSV01K-000276,53449.31,84,Accesorios
+Impresora de etiquetas Compacto modelo 000277,CSV01K-000277,53641.48,155,Impresión
+Calculadora científica Estándar modelo 000278,CSV01K-000278,53833.65,226,Oficina
+Detector de humo Premium modelo 000279,CSV01K-000279,54025.82,297,Seguridad
+Unidad SSD Pro modelo 000280,CSV01K-000280,54217.99,368,Almacenamiento
+Controlador digital Plus modelo 000281,CSV01K-000281,54410.16,439,Electrónica
+Proyector portátil Eco modelo 000282,CSV01K-000282,54602.33,510,Video
+Laptop empresarial Max modelo 000283,CSV01K-000283,54794.50,581,Cómputo
+Teléfono IP Ultra modelo 000284,CSV01K-000284,54986.67,652,Telefonía
+Router de alto rendimiento Compacto modelo 000285,CSV01K-000285,55178.84,723,Redes
+No-break UPS Estándar modelo 000286,CSV01K-000286,55371.01,794,Energía
+Micrófono USB Premium modelo 000287,CSV01K-000287,55563.18,865,Audio
+Soporte ajustable Pro modelo 000288,CSV01K-000288,55755.35,936,Accesorios
+Escáner documental Plus modelo 000289,CSV01K-000289,55947.52,1007,Impresión
+Organizador de escritorio Eco modelo 000290,CSV01K-000290,56139.69,1078,Oficina
+Sensor de movimiento Max modelo 000291,CSV01K-000291,56331.86,1149,Seguridad
+Disco duro externo Ultra modelo 000292,CSV01K-000292,56524.03,1220,Almacenamiento
+Sensor inteligente Compacto modelo 000293,CSV01K-000293,56716.20,1291,Electrónica
+Capturadora HDMI Estándar modelo 000294,CSV01K-000294,56908.37,1362,Video
+Teclado mecánico Premium modelo 000295,CSV01K-000295,57100.54,1433,Cómputo
+Base de carga móvil Pro modelo 000296,CSV01K-000296,57292.71,3,Telefonía
+Punto de acceso WiFi Plus modelo 000297,CSV01K-000297,57484.88,74,Redes
+Batería recargable Eco modelo 000298,CSV01K-000298,57677.05,145,Energía
+Bocinas estéreo Max modelo 000299,CSV01K-000299,57869.22,216,Audio
+Funda protectora Ultra modelo 000300,CSV01K-000300,58061.39,287,Accesorios
+Etiquetadora térmica Compacto modelo 000301,CSV01K-000301,58253.56,358,Impresión
+Lámpara de escritorio Estándar modelo 000302,CSV01K-000302,58445.73,429,Oficina
+Alarma inalámbrica Premium modelo 000303,CSV01K-000303,58637.90,500,Seguridad
+Tarjeta microSD Pro modelo 000304,CSV01K-000304,58830.07,571,Almacenamiento
+Módulo electrónico Plus modelo 000305,CSV01K-000305,59022.24,642,Electrónica
+Pantalla LED Eco modelo 000306,CSV01K-000306,59214.41,713,Video
+Memoria RAM Max modelo 000307,CSV01K-000307,59406.58,784,Cómputo
+Estación de conferencia Ultra modelo 000308,CSV01K-000308,59598.75,855,Telefonía
+Repetidor de señal Compacto modelo 000309,CSV01K-000309,59790.92,926,Redes
+Inversor de corriente Estándar modelo 000310,CSV01K-000310,59983.09,997,Energía
+Barra de sonido Premium modelo 000311,CSV01K-000311,60175.26,1068,Audio
+Hub multipuerto Pro modelo 000312,CSV01K-000312,60367.43,1139,Accesorios
+Impresora de etiquetas Plus modelo 000313,CSV01K-000313,60559.60,1210,Impresión
+Calculadora científica Eco modelo 000314,CSV01K-000314,60751.77,1281,Oficina
+Cámara de vigilancia Max modelo 000315,CSV01K-000315,60943.94,1352,Seguridad
+Unidad SSD Ultra modelo 000316,CSV01K-000316,61136.11,1423,Almacenamiento
+Controlador digital Compacto modelo 000317,CSV01K-000317,61328.28,1494,Electrónica
+Proyector portátil Estándar modelo 000318,CSV01K-000318,61520.45,64,Video
+Laptop empresarial Premium modelo 000319,CSV01K-000319,61712.62,135,Cómputo
+Teléfono IP Pro modelo 000320,CSV01K-000320,61904.79,206,Telefonía
+Router de alto rendimiento Plus modelo 000321,CSV01K-000321,62096.96,277,Redes
+Regulador de voltaje Eco modelo 000322,CSV01K-000322,62289.13,348,Energía
+Micrófono USB Max modelo 000323,CSV01K-000323,62481.30,419,Audio
+Soporte ajustable Ultra modelo 000324,CSV01K-000324,62673.47,490,Accesorios
+Escáner documental Compacto modelo 000325,CSV01K-000325,62865.64,561,Impresión
+Organizador de escritorio Estándar modelo 000326,CSV01K-000326,63057.81,632,Oficina
+Sensor de movimiento Premium modelo 000327,CSV01K-000327,63249.98,703,Seguridad
+Disco duro externo Pro modelo 000328,CSV01K-000328,63442.15,774,Almacenamiento
+Adaptador multifunción Plus modelo 000329,CSV01K-000329,63634.32,845,Electrónica
+Capturadora HDMI Eco modelo 000330,CSV01K-000330,63826.49,916,Video
+Teclado mecánico Max modelo 000331,CSV01K-000331,64018.66,987,Cómputo
+Base de carga móvil Ultra modelo 000332,CSV01K-000332,64210.83,1058,Telefonía
+Punto de acceso WiFi Compacto modelo 000333,CSV01K-000333,64403.00,1129,Redes
+Batería recargable Estándar modelo 000334,CSV01K-000334,64595.17,1200,Energía
+Bocinas estéreo Premium modelo 000335,CSV01K-000335,64787.34,1271,Audio
+Cable USB-C Pro modelo 000336,CSV01K-000336,64979.51,1342,Accesorios
+Etiquetadora térmica Plus modelo 000337,CSV01K-000337,65171.68,1413,Impresión
+Lámpara de escritorio Eco modelo 000338,CSV01K-000338,65363.85,1484,Oficina
+Alarma inalámbrica Max modelo 000339,CSV01K-000339,65556.02,54,Seguridad
+Tarjeta microSD Ultra modelo 000340,CSV01K-000340,65748.19,125,Almacenamiento
+Módulo electrónico Compacto modelo 000341,CSV01K-000341,65940.36,196,Electrónica
+Pantalla LED Estándar modelo 000342,CSV01K-000342,66132.53,267,Video
+Monitor profesional Premium modelo 000343,CSV01K-000343,66324.70,338,Cómputo
+Estación de conferencia Pro modelo 000344,CSV01K-000344,66516.87,409,Telefonía
+Repetidor de señal Plus modelo 000345,CSV01K-000345,66709.04,480,Redes
+Inversor de corriente Eco modelo 000346,CSV01K-000346,66901.21,551,Energía
+Barra de sonido Max modelo 000347,CSV01K-000347,67093.38,622,Audio
+Hub multipuerto Ultra modelo 000348,CSV01K-000348,67285.55,693,Accesorios
+Impresora de etiquetas Compacto modelo 000349,CSV01K-000349,67477.72,764,Impresión
+Silla ergonómica Estándar modelo 000350,CSV01K-000350,67669.89,835,Oficina
+Cámara de vigilancia Premium modelo 000351,CSV01K-000351,67862.06,906,Seguridad
+Unidad SSD Pro modelo 000352,CSV01K-000352,68054.23,977,Almacenamiento
+Controlador digital Plus modelo 000353,CSV01K-000353,68246.40,1048,Electrónica
+Proyector portátil Eco modelo 000354,CSV01K-000354,68438.57,1119,Video
+Laptop empresarial Max modelo 000355,CSV01K-000355,68630.74,1190,Cómputo
+Teléfono IP Ultra modelo 000356,CSV01K-000356,68822.91,1261,Telefonía
+Switch administrable Compacto modelo 000357,CSV01K-000357,69015.08,1332,Redes
+Regulador de voltaje Estándar modelo 000358,CSV01K-000358,69207.25,1403,Energía
+Micrófono USB Premium modelo 000359,CSV01K-000359,69399.42,1474,Audio
+Soporte ajustable Pro modelo 000360,CSV01K-000360,69591.59,44,Accesorios
+Escáner documental Plus modelo 000361,CSV01K-000361,69783.76,115,Impresión
+Organizador de escritorio Eco modelo 000362,CSV01K-000362,69975.93,186,Oficina
+Sensor de movimiento Max modelo 000363,CSV01K-000363,70168.10,257,Seguridad
+Memoria USB Ultra modelo 000364,CSV01K-000364,70360.27,328,Almacenamiento
+Adaptador multifunción Compacto modelo 000365,CSV01K-000365,70552.44,399,Electrónica
+Capturadora HDMI Estándar modelo 000366,CSV01K-000366,70744.61,470,Video
+Teclado mecánico Premium modelo 000367,CSV01K-000367,70936.78,541,Cómputo
+Base de carga móvil Pro modelo 000368,CSV01K-000368,71128.95,612,Telefonía
+Punto de acceso WiFi Plus modelo 000369,CSV01K-000369,71321.12,683,Redes
+Batería recargable Eco modelo 000370,CSV01K-000370,71513.29,754,Energía
+Interfaz de audio Max modelo 000371,CSV01K-000371,71705.46,825,Audio
+Cable USB-C Ultra modelo 000372,CSV01K-000372,71897.63,896,Accesorios
+Etiquetadora térmica Compacto modelo 000373,CSV01K-000373,72089.80,967,Impresión
+Lámpara de escritorio Estándar modelo 000374,CSV01K-000374,72281.97,1038,Oficina
+Alarma inalámbrica Premium modelo 000375,CSV01K-000375,72474.14,1109,Seguridad
+Tarjeta microSD Pro modelo 000376,CSV01K-000376,72666.31,1180,Almacenamiento
+Módulo electrónico Plus modelo 000377,CSV01K-000377,72858.48,1251,Electrónica
+Soporte para monitor Eco modelo 000378,CSV01K-000378,73050.65,1322,Video
+Monitor profesional Max modelo 000379,CSV01K-000379,73242.82,1393,Cómputo
+Estación de conferencia Ultra modelo 000380,CSV01K-000380,73434.99,1464,Telefonía
+Repetidor de señal Compacto modelo 000381,CSV01K-000381,73627.16,34,Redes
+Inversor de corriente Estándar modelo 000382,CSV01K-000382,73819.33,105,Energía
+Barra de sonido Premium modelo 000383,CSV01K-000383,74011.50,176,Audio
+Hub multipuerto Pro modelo 000384,CSV01K-000384,74203.67,247,Accesorios
+Impresora láser Plus modelo 000385,CSV01K-000385,74395.84,318,Impresión
+Silla ergonómica Eco modelo 000386,CSV01K-000386,74588.01,389,Oficina
+Cámara de vigilancia Max modelo 000387,CSV01K-000387,74780.18,460,Seguridad
+Unidad SSD Ultra modelo 000388,CSV01K-000388,74972.35,531,Almacenamiento
+Controlador digital Compacto modelo 000389,CSV01K-000389,75164.52,602,Electrónica
+Proyector portátil Estándar modelo 000390,CSV01K-000390,75356.69,673,Video
+Laptop empresarial Premium modelo 000391,CSV01K-000391,75548.86,744,Cómputo
+Auricular manos libres Pro modelo 000392,CSV01K-000392,75741.03,815,Telefonía
+Switch administrable Plus modelo 000393,CSV01K-000393,75933.20,886,Redes
+Regulador de voltaje Eco modelo 000394,CSV01K-000394,76125.37,957,Energía
+Micrófono USB Max modelo 000395,CSV01K-000395,76317.54,1028,Audio
+Soporte ajustable Ultra modelo 000396,CSV01K-000396,76509.71,1099,Accesorios
+Escáner documental Compacto modelo 000397,CSV01K-000397,76701.88,1170,Impresión
+Organizador de escritorio Estándar modelo 000398,CSV01K-000398,76894.05,1241,Oficina
+Cerradura electrónica Premium modelo 000399,CSV01K-000399,77086.22,1312,Seguridad
+Memoria USB Pro modelo 000400,CSV01K-000400,77278.39,1383,Almacenamiento
+Adaptador multifunción Plus modelo 000401,CSV01K-000401,77470.56,1454,Electrónica
+Capturadora HDMI Eco modelo 000402,CSV01K-000402,77662.73,24,Video
+Teclado mecánico Max modelo 000403,CSV01K-000403,77854.90,95,Cómputo
+Base de carga móvil Ultra modelo 000404,CSV01K-000404,78047.07,166,Telefonía
+Punto de acceso WiFi Compacto modelo 000405,CSV01K-000405,78239.24,237,Redes
+Supresor de picos Estándar modelo 000406,CSV01K-000406,78431.41,308,Energía
+Interfaz de audio Premium modelo 000407,CSV01K-000407,78623.58,379,Audio
+Cable USB-C Pro modelo 000408,CSV01K-000408,78815.75,450,Accesorios
+Etiquetadora térmica Plus modelo 000409,CSV01K-000409,79007.92,521,Impresión
+Lámpara de escritorio Eco modelo 000410,CSV01K-000410,79200.09,592,Oficina
+"Alarma inalámbrica Max modelo 000411, edición especial",CSV01K-000411,79392.26,663,Seguridad
+Tarjeta microSD Ultra modelo 000412,CSV01K-000412,79584.43,734,Almacenamiento
+Estación de carga Compacto modelo 000413,CSV01K-000413,79776.60,805,Electrónica
+Soporte para monitor Estándar modelo 000414,CSV01K-000414,79968.77,876,Video
+Monitor profesional Premium modelo 000415,CSV01K-000415,260.94,947,Cómputo
+Estación de conferencia Pro modelo 000416,CSV01K-000416,453.11,1018,Telefonía
+Repetidor de señal Plus modelo 000417,CSV01K-000417,645.28,1089,Redes
+Inversor de corriente Eco modelo 000418,CSV01K-000418,837.45,1160,Energía
+Barra de sonido Max modelo 000419,CSV01K-000419,1029.62,1231,Audio
+Mouse inalámbrico Ultra modelo 000420,CSV01K-000420,1221.79,1302,Accesorios
+Impresora láser Compacto modelo 000421,CSV01K-000421,1413.96,1373,Impresión
+Silla ergonómica Estándar modelo 000422,CSV01K-000422,1606.13,1444,Oficina
+Cámara de vigilancia Premium modelo 000423,CSV01K-000423,1798.30,14,Seguridad
+Unidad SSD Pro modelo 000424,CSV01K-000424,1990.47,85,Almacenamiento
+Controlador digital Plus modelo 000425,CSV01K-000425,2182.64,156,Electrónica
+Proyector portátil Eco modelo 000426,CSV01K-000426,2374.81,227,Video
+Mini PC Max modelo 000427,CSV01K-000427,2566.98,298,Cómputo
+Auricular manos libres Ultra modelo 000428,CSV01K-000428,2759.15,369,Telefonía
+Switch administrable Compacto modelo 000429,CSV01K-000429,2951.32,440,Redes
+Regulador de voltaje Estándar modelo 000430,CSV01K-000430,3143.49,511,Energía
+Micrófono USB Premium modelo 000431,CSV01K-000431,3335.66,582,Audio
+Soporte ajustable Pro modelo 000432,CSV01K-000432,3527.83,653,Accesorios
+Escáner documental Plus modelo 000433,CSV01K-000433,3720.00,724,Impresión
+Destructora de papel Eco modelo 000434,CSV01K-000434,3912.17,795,Oficina
+Cerradura electrónica Max modelo 000435,CSV01K-000435,4104.34,866,Seguridad
+Memoria USB Ultra modelo 000436,CSV01K-000436,4296.51,937,Almacenamiento
+Adaptador multifunción Compacto modelo 000437,CSV01K-000437,4488.68,1008,Electrónica
+Capturadora HDMI Estándar modelo 000438,CSV01K-000438,4680.85,1079,Video
+Teclado mecánico Premium modelo 000439,CSV01K-000439,4873.02,1150,Cómputo
+Base de carga móvil Pro modelo 000440,CSV01K-000440,5065.19,1221,Telefonía
+Cable de red Cat6 Plus modelo 000441,CSV01K-000441,5257.36,1292,Redes
+Supresor de picos Eco modelo 000442,CSV01K-000442,5449.53,1363,Energía
+Interfaz de audio Max modelo 000443,CSV01K-000443,5641.70,1434,Audio
+Cable USB-C Ultra modelo 000444,CSV01K-000444,5833.87,4,Accesorios
+Etiquetadora térmica Compacto modelo 000445,CSV01K-000445,6026.04,75,Impresión
+Lámpara de escritorio Estándar modelo 000446,CSV01K-000446,6218.21,146,Oficina
+Alarma inalámbrica Premium modelo 000447,CSV01K-000447,6410.38,217,Seguridad
+Servidor NAS Pro modelo 000448,CSV01K-000448,6602.55,288,Almacenamiento
+Estación de carga Plus modelo 000449,CSV01K-000449,6794.72,359,Electrónica
+Soporte para monitor Eco modelo 000450,CSV01K-000450,6986.89,430,Video
+Monitor profesional Max modelo 000451,CSV01K-000451,7179.06,501,Cómputo
+Estación de conferencia Ultra modelo 000452,CSV01K-000452,7371.23,572,Telefonía
+Repetidor de señal Compacto modelo 000453,CSV01K-000453,7563.40,643,Redes
+Inversor de corriente Estándar modelo 000454,CSV01K-000454,7755.57,714,Energía
+Audífonos Bluetooth Premium modelo 000455,CSV01K-000455,7947.74,785,Audio
+Mouse inalámbrico Pro modelo 000456,CSV01K-000456,8139.91,856,Accesorios
+Impresora láser Plus modelo 000457,CSV01K-000457,8332.08,927,Impresión
+Silla ergonómica Eco modelo 000458,CSV01K-000458,8524.25,998,Oficina
+Cámara de vigilancia Max modelo 000459,CSV01K-000459,8716.42,1069,Seguridad
+Unidad SSD Ultra modelo 000460,CSV01K-000460,8908.59,1140,Almacenamiento
+Controlador digital Compacto modelo 000461,CSV01K-000461,9100.76,1211,Electrónica
+Cámara web HD Estándar modelo 000462,CSV01K-000462,9292.93,1282,Video
+Mini PC Premium modelo 000463,CSV01K-000463,9485.10,1353,Cómputo
+Auricular manos libres Pro modelo 000464,CSV01K-000464,9677.27,1424,Telefonía
+Switch administrable Plus modelo 000465,CSV01K-000465,9869.44,1495,Redes
+Regulador de voltaje Eco modelo 000466,CSV01K-000466,10061.61,65,Energía
+Micrófono USB Max modelo 000467,CSV01K-000467,10253.78,136,Audio
+Soporte ajustable Ultra modelo 000468,CSV01K-000468,10445.95,207,Accesorios
+Tóner compatible Compacto modelo 000469,CSV01K-000469,10638.12,278,Impresión
+Destructora de papel Estándar modelo 000470,CSV01K-000470,10830.29,349,Oficina
+Cerradura electrónica Premium modelo 000471,CSV01K-000471,11022.46,420,Seguridad
+Memoria USB Pro modelo 000472,CSV01K-000472,11214.63,491,Almacenamiento
+Adaptador multifunción Plus modelo 000473,CSV01K-000473,11406.80,562,Electrónica
+Capturadora HDMI Eco modelo 000474,CSV01K-000474,11598.97,633,Video
+Teclado mecánico Max modelo 000475,CSV01K-000475,11791.14,704,Cómputo
+Cargador rápido Ultra modelo 000476,CSV01K-000476,11983.31,775,Telefonía
+Cable de red Cat6 Compacto modelo 000477,CSV01K-000477,12175.48,846,Redes
+Supresor de picos Estándar modelo 000478,CSV01K-000478,12367.65,917,Energía
+Interfaz de audio Premium modelo 000479,CSV01K-000479,12559.82,988,Audio
+Cable USB-C Pro modelo 000480,CSV01K-000480,12751.99,1059,Accesorios
+Etiquetadora térmica Plus modelo 000481,CSV01K-000481,12944.16,1130,Impresión
+Lámpara de escritorio Eco modelo 000482,CSV01K-000482,13136.33,1201,Oficina
+Detector de humo Max modelo 000483,CSV01K-000483,13328.50,1272,Seguridad
+Servidor NAS Ultra modelo 000484,CSV01K-000484,13520.67,1343,Almacenamiento
+Estación de carga Compacto modelo 000485,CSV01K-000485,13712.84,1414,Electrónica
+Soporte para monitor Estándar modelo 000486,CSV01K-000486,13905.01,1485,Video
+Monitor profesional Premium modelo 000487,CSV01K-000487,14097.18,55,Cómputo
+Estación de conferencia Pro modelo 000488,CSV01K-000488,14289.35,126,Telefonía
+Repetidor de señal Plus modelo 000489,CSV01K-000489,14481.52,197,Redes
+No-break UPS Eco modelo 000490,CSV01K-000490,14673.69,268,Energía
+Audífonos Bluetooth Max modelo 000491,CSV01K-000491,14865.86,339,Audio
+Mouse inalámbrico Ultra modelo 000492,CSV01K-000492,15058.03,410,Accesorios
+Impresora láser Compacto modelo 000493,CSV01K-000493,15250.20,481,Impresión
+Silla ergonómica Estándar modelo 000494,CSV01K-000494,15442.37,552,Oficina
+Cámara de vigilancia Premium modelo 000495,CSV01K-000495,15634.54,623,Seguridad
+Unidad SSD Pro modelo 000496,CSV01K-000496,15826.71,694,Almacenamiento
+Sensor inteligente Plus modelo 000497,CSV01K-000497,16018.88,765,Electrónica
+Cámara web HD Eco modelo 000498,CSV01K-000498,16211.05,836,Video
+Mini PC Max modelo 000499,CSV01K-000499,16403.22,907,Cómputo
+Auricular manos libres Ultra modelo 000500,CSV01K-000500,16595.39,978,Telefonía
+Switch administrable Compacto modelo 000501,CSV01K-000501,16787.56,1049,Redes
+Regulador de voltaje Estándar modelo 000502,CSV01K-000502,16979.73,1120,Energía
+Micrófono USB Premium modelo 000503,CSV01K-000503,17171.90,1191,Audio
+Funda protectora Pro modelo 000504,CSV01K-000504,17364.07,1262,Accesorios
+Tóner compatible Plus modelo 000505,CSV01K-000505,17556.24,1333,Impresión
+Destructora de papel Eco modelo 000506,CSV01K-000506,17748.41,1404,Oficina
+Cerradura electrónica Max modelo 000507,CSV01K-000507,17940.58,1475,Seguridad
+Memoria USB Ultra modelo 000508,CSV01K-000508,18132.75,45,Almacenamiento
+Adaptador multifunción Compacto modelo 000509,CSV01K-000509,18324.92,116,Electrónica
+Capturadora HDMI Estándar modelo 000510,CSV01K-000510,18517.09,187,Video
+Memoria RAM Premium modelo 000511,CSV01K-000511,18709.26,258,Cómputo
+Cargador rápido Pro modelo 000512,CSV01K-000512,18901.43,329,Telefonía
+Cable de red Cat6 Plus modelo 000513,CSV01K-000513,19093.60,400,Redes
+Supresor de picos Eco modelo 000514,CSV01K-000514,19285.77,471,Energía
+Interfaz de audio Max modelo 000515,CSV01K-000515,19477.94,542,Audio
+Cable USB-C Ultra modelo 000516,CSV01K-000516,19670.11,613,Accesorios
+Etiquetadora térmica Compacto modelo 000517,CSV01K-000517,19862.28,684,Impresión
+Calculadora científica Estándar modelo 000518,CSV01K-000518,20054.45,755,Oficina
+Detector de humo Premium modelo 000519,CSV01K-000519,20246.62,826,Seguridad
+Servidor NAS Pro modelo 000520,CSV01K-000520,20438.79,897,Almacenamiento
+Estación de carga Plus modelo 000521,CSV01K-000521,20630.96,968,Electrónica
+Soporte para monitor Eco modelo 000522,CSV01K-000522,20823.13,1039,Video
+Monitor profesional Max modelo 000523,CSV01K-000523,21015.30,1110,Cómputo
+Estación de conferencia Ultra modelo 000524,CSV01K-000524,21207.47,1181,Telefonía
+Router de alto rendimiento Compacto modelo 000525,CSV01K-000525,21399.64,1252,Redes
+No-break UPS Estándar modelo 000526,CSV01K-000526,21591.81,1323,Energía
+Audífonos Bluetooth Premium modelo 000527,CSV01K-000527,21783.98,1394,Audio
+Mouse inalámbrico Pro modelo 000528,CSV01K-000528,21976.15,1465,Accesorios
+Impresora láser Plus modelo 000529,CSV01K-000529,22168.32,35,Impresión
+Silla ergonómica Eco modelo 000530,CSV01K-000530,22360.49,106,Oficina
+Cámara de vigilancia Max modelo 000531,CSV01K-000531,22552.66,177,Seguridad
+Disco duro externo Ultra modelo 000532,CSV01K-000532,22744.83,248,Almacenamiento
+Sensor inteligente Compacto modelo 000533,CSV01K-000533,22937.00,319,Electrónica
+Cámara web HD Estándar modelo 000534,CSV01K-000534,23129.17,390,Video
+Mini PC Premium modelo 000535,CSV01K-000535,23321.34,461,Cómputo
+Auricular manos libres Pro modelo 000536,CSV01K-000536,23513.51,532,Telefonía
+Switch administrable Plus modelo 000537,CSV01K-000537,23705.68,603,Redes
+Regulador de voltaje Eco modelo 000538,CSV01K-000538,23897.85,674,Energía
+Bocinas estéreo Max modelo 000539,CSV01K-000539,24090.02,745,Audio
+Funda protectora Ultra modelo 000540,CSV01K-000540,24282.19,816,Accesorios
+Tóner compatible Compacto modelo 000541,CSV01K-000541,24474.36,887,Impresión
+Destructora de papel Estándar modelo 000542,CSV01K-000542,24666.53,958,Oficina
+Cerradura electrónica Premium modelo 000543,CSV01K-000543,24858.70,1029,Seguridad
+Memoria USB Pro modelo 000544,CSV01K-000544,25050.87,1100,Almacenamiento
+Adaptador multifunción Plus modelo 000545,CSV01K-000545,25243.04,1171,Electrónica
+Pantalla LED Eco modelo 000546,CSV01K-000546,25435.21,1242,Video
+Memoria RAM Max modelo 000547,CSV01K-000547,25627.38,1313,Cómputo
+"Cargador rápido Ultra modelo 000548, edición especial",CSV01K-000548,25819.55,1384,Telefonía
+Cable de red Cat6 Compacto modelo 000549,CSV01K-000549,26011.72,1455,Redes
+Supresor de picos Estándar modelo 000550,CSV01K-000550,26203.89,25,Energía
+Interfaz de audio Premium modelo 000551,CSV01K-000551,26396.06,96,Audio
+Cable USB-C Pro modelo 000552,CSV01K-000552,26588.23,167,Accesorios
+Impresora de etiquetas Plus modelo 000553,CSV01K-000553,26780.40,238,Impresión
+Calculadora científica Eco modelo 000554,CSV01K-000554,26972.57,309,Oficina
+Detector de humo Max modelo 000555,CSV01K-000555,27164.74,380,Seguridad
+Servidor NAS Ultra modelo 000556,CSV01K-000556,27356.91,451,Almacenamiento
+Estación de carga Compacto modelo 000557,CSV01K-000557,27549.08,522,Electrónica
+Soporte para monitor Estándar modelo 000558,CSV01K-000558,27741.25,593,Video
+Monitor profesional Premium modelo 000559,CSV01K-000559,27933.42,664,Cómputo
+Teléfono IP Pro modelo 000560,CSV01K-000560,28125.59,735,Telefonía
+Router de alto rendimiento Plus modelo 000561,CSV01K-000561,28317.76,806,Redes
+No-break UPS Eco modelo 000562,CSV01K-000562,28509.93,877,Energía
+Audífonos Bluetooth Max modelo 000563,CSV01K-000563,28702.10,948,Audio
+Mouse inalámbrico Ultra modelo 000564,CSV01K-000564,28894.27,1019,Accesorios
+Impresora láser Compacto modelo 000565,CSV01K-000565,29086.44,1090,Impresión
+Silla ergonómica Estándar modelo 000566,CSV01K-000566,29278.61,1161,Oficina
+Sensor de movimiento Premium modelo 000567,CSV01K-000567,29470.78,1232,Seguridad
+Disco duro externo Pro modelo 000568,CSV01K-000568,29662.95,1303,Almacenamiento
+Sensor inteligente Plus modelo 000569,CSV01K-000569,29855.12,1374,Electrónica
+Cámara web HD Eco modelo 000570,CSV01K-000570,30047.29,1445,Video
+Mini PC Max modelo 000571,CSV01K-000571,30239.46,15,Cómputo
+Auricular manos libres Ultra modelo 000572,CSV01K-000572,30431.63,86,Telefonía
+Switch administrable Compacto modelo 000573,CSV01K-000573,30623.80,157,Redes
+Batería recargable Estándar modelo 000574,CSV01K-000574,30815.97,228,Energía
+Bocinas estéreo Premium modelo 000575,CSV01K-000575,31008.14,299,Audio
+Funda protectora Pro modelo 000576,CSV01K-000576,31200.31,370,Accesorios
+Tóner compatible Plus modelo 000577,CSV01K-000577,31392.48,441,Impresión
+Destructora de papel Eco modelo 000578,CSV01K-000578,31584.65,512,Oficina
+Cerradura electrónica Max modelo 000579,CSV01K-000579,31776.82,583,Seguridad
+Memoria USB Ultra modelo 000580,CSV01K-000580,31968.99,654,Almacenamiento
+Módulo electrónico Compacto modelo 000581,CSV01K-000581,32161.16,725,Electrónica
+Pantalla LED Estándar modelo 000582,CSV01K-000582,32353.33,796,Video
+Memoria RAM Premium modelo 000583,CSV01K-000583,32545.50,867,Cómputo
+Cargador rápido Pro modelo 000584,CSV01K-000584,32737.67,938,Telefonía
+Cable de red Cat6 Plus modelo 000585,CSV01K-000585,32929.84,1009,Redes
+Supresor de picos Eco modelo 000586,CSV01K-000586,33122.01,1080,Energía
+Interfaz de audio Max modelo 000587,CSV01K-000587,33314.18,1151,Audio
+Hub multipuerto Ultra modelo 000588,CSV01K-000588,33506.35,1222,Accesorios
+Impresora de etiquetas Compacto modelo 000589,CSV01K-000589,33698.52,1293,Impresión
+Calculadora científica Estándar modelo 000590,CSV01K-000590,33890.69,1364,Oficina
+Detector de humo Premium modelo 000591,CSV01K-000591,34082.86,1435,Seguridad
+Servidor NAS Pro modelo 000592,CSV01K-000592,34275.03,5,Almacenamiento
+Estación de carga Plus modelo 000593,CSV01K-000593,34467.20,76,Electrónica
+Soporte para monitor Eco modelo 000594,CSV01K-000594,34659.37,147,Video
+Laptop empresarial Max modelo 000595,CSV01K-000595,34851.54,218,Cómputo
+Teléfono IP Ultra modelo 000596,CSV01K-000596,35043.71,289,Telefonía
+Router de alto rendimiento Compacto modelo 000597,CSV01K-000597,35235.88,360,Redes
+No-break UPS Estándar modelo 000598,CSV01K-000598,35428.05,431,Energía
+Audífonos Bluetooth Premium modelo 000599,CSV01K-000599,35620.22,502,Audio
+Mouse inalámbrico Pro modelo 000600,CSV01K-000600,35812.39,573,Accesorios
+Impresora láser Plus modelo 000601,CSV01K-000601,36004.56,644,Impresión
+Organizador de escritorio Eco modelo 000602,CSV01K-000602,36196.73,715,Oficina
+Sensor de movimiento Max modelo 000603,CSV01K-000603,36388.90,786,Seguridad
+Disco duro externo Ultra modelo 000604,CSV01K-000604,36581.07,857,Almacenamiento
+Sensor inteligente Compacto modelo 000605,CSV01K-000605,36773.24,928,Electrónica
+Cámara web HD Estándar modelo 000606,CSV01K-000606,36965.41,999,Video
+Mini PC Premium modelo 000607,CSV01K-000607,37157.58,1070,Cómputo
+Auricular manos libres Pro modelo 000608,CSV01K-000608,37349.75,1141,Telefonía
+Punto de acceso WiFi Plus modelo 000609,CSV01K-000609,37541.92,1212,Redes
+Batería recargable Eco modelo 000610,CSV01K-000610,37734.09,1283,Energía
+Bocinas estéreo Max modelo 000611,CSV01K-000611,37926.26,1354,Audio
+Funda protectora Ultra modelo 000612,CSV01K-000612,38118.43,1425,Accesorios
+Tóner compatible Compacto modelo 000613,CSV01K-000613,38310.60,1496,Impresión
+Destructora de papel Estándar modelo 000614,CSV01K-000614,38502.77,66,Oficina
+Cerradura electrónica Premium modelo 000615,CSV01K-000615,38694.94,137,Seguridad
+Tarjeta microSD Pro modelo 000616,CSV01K-000616,38887.11,208,Almacenamiento
+Módulo electrónico Plus modelo 000617,CSV01K-000617,39079.28,279,Electrónica
+Pantalla LED Eco modelo 000618,CSV01K-000618,39271.45,350,Video
+Memoria RAM Max modelo 000619,CSV01K-000619,39463.62,421,Cómputo
+Cargador rápido Ultra modelo 000620,CSV01K-000620,39655.79,492,Telefonía
+Cable de red Cat6 Compacto modelo 000621,CSV01K-000621,39847.96,563,Redes
+Supresor de picos Estándar modelo 000622,CSV01K-000622,40040.13,634,Energía
+Barra de sonido Premium modelo 000623,CSV01K-000623,40232.30,705,Audio
+Hub multipuerto Pro modelo 000624,CSV01K-000624,40424.47,776,Accesorios
+Impresora de etiquetas Plus modelo 000625,CSV01K-000625,40616.64,847,Impresión
+Calculadora científica Eco modelo 000626,CSV01K-000626,40808.81,918,Oficina
+Detector de humo Max modelo 000627,CSV01K-000627,41000.98,989,Seguridad
+Servidor NAS Ultra modelo 000628,CSV01K-000628,41193.15,1060,Almacenamiento
+Estación de carga Compacto modelo 000629,CSV01K-000629,41385.32,1131,Electrónica
+Proyector portátil Estándar modelo 000630,CSV01K-000630,41577.49,1202,Video
+Laptop empresarial Premium modelo 000631,CSV01K-000631,41769.66,1273,Cómputo
+Teléfono IP Pro modelo 000632,CSV01K-000632,41961.83,1344,Telefonía
+Router de alto rendimiento Plus modelo 000633,CSV01K-000633,42154.00,1415,Redes
+No-break UPS Eco modelo 000634,CSV01K-000634,42346.17,1486,Energía
+Audífonos Bluetooth Max modelo 000635,CSV01K-000635,42538.34,56,Audio
+Mouse inalámbrico Ultra modelo 000636,CSV01K-000636,42730.51,127,Accesorios
+Escáner documental Compacto modelo 000637,CSV01K-000637,42922.68,198,Impresión
+Organizador de escritorio Estándar modelo 000638,CSV01K-000638,43114.85,269,Oficina
+Sensor de movimiento Premium modelo 000639,CSV01K-000639,43307.02,340,Seguridad
+Disco duro externo Pro modelo 000640,CSV01K-000640,43499.19,411,Almacenamiento
+Sensor inteligente Plus modelo 000641,CSV01K-000641,43691.36,482,Electrónica
+Cámara web HD Eco modelo 000642,CSV01K-000642,43883.53,553,Video
+Mini PC Max modelo 000643,CSV01K-000643,44075.70,624,Cómputo
+Base de carga móvil Ultra modelo 000644,CSV01K-000644,44267.87,695,Telefonía
+Punto de acceso WiFi Compacto modelo 000645,CSV01K-000645,44460.04,766,Redes
+Batería recargable Estándar modelo 000646,CSV01K-000646,44652.21,837,Energía
+Bocinas estéreo Premium modelo 000647,CSV01K-000647,44844.38,908,Audio
+Funda protectora Pro modelo 000648,CSV01K-000648,45036.55,979,Accesorios
+Tóner compatible Plus modelo 000649,CSV01K-000649,45228.72,1050,Impresión
+Destructora de papel Eco modelo 000650,CSV01K-000650,45420.89,1121,Oficina
+Alarma inalámbrica Max modelo 000651,CSV01K-000651,45613.06,1192,Seguridad
+Tarjeta microSD Ultra modelo 000652,CSV01K-000652,45805.23,1263,Almacenamiento
+Módulo electrónico Compacto modelo 000653,CSV01K-000653,45997.40,1334,Electrónica
+Pantalla LED Estándar modelo 000654,CSV01K-000654,46189.57,1405,Video
+Memoria RAM Premium modelo 000655,CSV01K-000655,46381.74,1476,Cómputo
+Cargador rápido Pro modelo 000656,CSV01K-000656,46573.91,46,Telefonía
+Cable de red Cat6 Plus modelo 000657,CSV01K-000657,46766.08,117,Redes
+Inversor de corriente Eco modelo 000658,CSV01K-000658,46958.25,188,Energía
+Barra de sonido Max modelo 000659,CSV01K-000659,47150.42,259,Audio
+Hub multipuerto Ultra modelo 000660,CSV01K-000660,47342.59,330,Accesorios
+Impresora de etiquetas Compacto modelo 000661,CSV01K-000661,47534.76,401,Impresión
+Calculadora científica Estándar modelo 000662,CSV01K-000662,47726.93,472,Oficina
+Detector de humo Premium modelo 000663,CSV01K-000663,47919.10,543,Seguridad
+Servidor NAS Pro modelo 000664,CSV01K-000664,48111.27,614,Almacenamiento
+Controlador digital Plus modelo 000665,CSV01K-000665,48303.44,685,Electrónica
+Proyector portátil Eco modelo 000666,CSV01K-000666,48495.61,756,Video
+Laptop empresarial Max modelo 000667,CSV01K-000667,48687.78,827,Cómputo
+Teléfono IP Ultra modelo 000668,CSV01K-000668,48879.95,898,Telefonía
+Router de alto rendimiento Compacto modelo 000669,CSV01K-000669,49072.12,969,Redes
+No-break UPS Estándar modelo 000670,CSV01K-000670,49264.29,1040,Energía
+Audífonos Bluetooth Premium modelo 000671,CSV01K-000671,49456.46,1111,Audio
+Soporte ajustable Pro modelo 000672,CSV01K-000672,49648.63,1182,Accesorios
+Escáner documental Plus modelo 000673,CSV01K-000673,49840.80,1253,Impresión
+Organizador de escritorio Eco modelo 000674,CSV01K-000674,50032.97,1324,Oficina
+Sensor de movimiento Max modelo 000675,CSV01K-000675,50225.14,1395,Seguridad
+Disco duro externo Ultra modelo 000676,CSV01K-000676,50417.31,1466,Almacenamiento
+Sensor inteligente Compacto modelo 000677,CSV01K-000677,50609.48,36,Electrónica
+Cámara web HD Estándar modelo 000678,CSV01K-000678,50801.65,107,Video
+Teclado mecánico Premium modelo 000679,CSV01K-000679,50993.82,178,Cómputo
+Base de carga móvil Pro modelo 000680,CSV01K-000680,51185.99,249,Telefonía
+Punto de acceso WiFi Plus modelo 000681,CSV01K-000681,51378.16,320,Redes
+Batería recargable Eco modelo 000682,CSV01K-000682,51570.33,391,Energía
+Bocinas estéreo Max modelo 000683,CSV01K-000683,51762.50,462,Audio
+Funda protectora Ultra modelo 000684,CSV01K-000684,51954.67,533,Accesorios
+"Tóner compatible Compacto modelo 000685, edición especial",CSV01K-000685,52146.84,604,Impresión
+Lámpara de escritorio Estándar modelo 000686,CSV01K-000686,52339.01,675,Oficina
+Alarma inalámbrica Premium modelo 000687,CSV01K-000687,52531.18,746,Seguridad
+Tarjeta microSD Pro modelo 000688,CSV01K-000688,52723.35,817,Almacenamiento
+Módulo electrónico Plus modelo 000689,CSV01K-000689,52915.52,888,Electrónica
+Pantalla LED Eco modelo 000690,CSV01K-000690,53107.69,959,Video
+Memoria RAM Max modelo 000691,CSV01K-000691,53299.86,1030,Cómputo
+Cargador rápido Ultra modelo 000692,CSV01K-000692,53492.03,1101,Telefonía
+Repetidor de señal Compacto modelo 000693,CSV01K-000693,53684.20,1172,Redes
+Inversor de corriente Estándar modelo 000694,CSV01K-000694,53876.37,1243,Energía
+Barra de sonido Premium modelo 000695,CSV01K-000695,54068.54,1314,Audio
+Hub multipuerto Pro modelo 000696,CSV01K-000696,54260.71,1385,Accesorios
+Impresora de etiquetas Plus modelo 000697,CSV01K-000697,54452.88,1456,Impresión
+Calculadora científica Eco modelo 000698,CSV01K-000698,54645.05,26,Oficina
+Detector de humo Max modelo 000699,CSV01K-000699,54837.22,97,Seguridad
+Unidad SSD Ultra modelo 000700,CSV01K-000700,55029.39,168,Almacenamiento
+Controlador digital Compacto modelo 000701,CSV01K-000701,55221.56,239,Electrónica
+Proyector portátil Estándar modelo 000702,CSV01K-000702,55413.73,310,Video
+Laptop empresarial Premium modelo 000703,CSV01K-000703,55605.90,381,Cómputo
+Teléfono IP Pro modelo 000704,CSV01K-000704,55798.07,452,Telefonía
+Router de alto rendimiento Plus modelo 000705,CSV01K-000705,55990.24,523,Redes
+No-break UPS Eco modelo 000706,CSV01K-000706,56182.41,594,Energía
+Micrófono USB Max modelo 000707,CSV01K-000707,56374.58,665,Audio
+Soporte ajustable Ultra modelo 000708,CSV01K-000708,56566.75,736,Accesorios
+Escáner documental Compacto modelo 000709,CSV01K-000709,56758.92,807,Impresión
+Organizador de escritorio Estándar modelo 000710,CSV01K-000710,56951.09,878,Oficina
+Sensor de movimiento Premium modelo 000711,CSV01K-000711,57143.26,949,Seguridad
+Disco duro externo Pro modelo 000712,CSV01K-000712,57335.43,1020,Almacenamiento
+Sensor inteligente Plus modelo 000713,CSV01K-000713,57527.60,1091,Electrónica
+Capturadora HDMI Eco modelo 000714,CSV01K-000714,57719.77,1162,Video
+Teclado mecánico Max modelo 000715,CSV01K-000715,57911.94,1233,Cómputo
+Base de carga móvil Ultra modelo 000716,CSV01K-000716,58104.11,1304,Telefonía
+Punto de acceso WiFi Compacto modelo 000717,CSV01K-000717,58296.28,1375,Redes
+Batería recargable Estándar modelo 000718,CSV01K-000718,58488.45,1446,Energía
+Bocinas estéreo Premium modelo 000719,CSV01K-000719,58680.62,16,Audio
+Funda protectora Pro modelo 000720,CSV01K-000720,58872.79,87,Accesorios
+Etiquetadora térmica Plus modelo 000721,CSV01K-000721,59064.96,158,Impresión
+Lámpara de escritorio Eco modelo 000722,CSV01K-000722,59257.13,229,Oficina
+Alarma inalámbrica Max modelo 000723,CSV01K-000723,59449.30,300,Seguridad
+Tarjeta microSD Ultra modelo 000724,CSV01K-000724,59641.47,371,Almacenamiento
+Módulo electrónico Compacto modelo 000725,CSV01K-000725,59833.64,442,Electrónica
+Pantalla LED Estándar modelo 000726,CSV01K-000726,60025.81,513,Video
+Memoria RAM Premium modelo 000727,CSV01K-000727,60217.98,584,Cómputo
+Estación de conferencia Pro modelo 000728,CSV01K-000728,60410.15,655,Telefonía
+Repetidor de señal Plus modelo 000729,CSV01K-000729,60602.32,726,Redes
+Inversor de corriente Eco modelo 000730,CSV01K-000730,60794.49,797,Energía
+Barra de sonido Max modelo 000731,CSV01K-000731,60986.66,868,Audio
+Hub multipuerto Ultra modelo 000732,CSV01K-000732,61178.83,939,Accesorios
+Impresora de etiquetas Compacto modelo 000733,CSV01K-000733,61371.00,1010,Impresión
+Calculadora científica Estándar modelo 000734,CSV01K-000734,61563.17,1081,Oficina
+Cámara de vigilancia Premium modelo 000735,CSV01K-000735,61755.34,1152,Seguridad
+Unidad SSD Pro modelo 000736,CSV01K-000736,61947.51,1223,Almacenamiento
+Controlador digital Plus modelo 000737,CSV01K-000737,62139.68,1294,Electrónica
+Proyector portátil Eco modelo 000738,CSV01K-000738,62331.85,1365,Video
+Laptop empresarial Max modelo 000739,CSV01K-000739,62524.02,1436,Cómputo
+Teléfono IP Ultra modelo 000740,CSV01K-000740,62716.19,6,Telefonía
+Router de alto rendimiento Compacto modelo 000741,CSV01K-000741,62908.36,77,Redes
+Regulador de voltaje Estándar modelo 000742,CSV01K-000742,63100.53,148,Energía
+Micrófono USB Premium modelo 000743,CSV01K-000743,63292.70,219,Audio
+Soporte ajustable Pro modelo 000744,CSV01K-000744,63484.87,290,Accesorios
+Escáner documental Plus modelo 000745,CSV01K-000745,63677.04,361,Impresión
+Organizador de escritorio Eco modelo 000746,CSV01K-000746,63869.21,432,Oficina
+Sensor de movimiento Max modelo 000747,CSV01K-000747,64061.38,503,Seguridad
+Disco duro externo Ultra modelo 000748,CSV01K-000748,64253.55,574,Almacenamiento
+Adaptador multifunción Compacto modelo 000749,CSV01K-000749,64445.72,645,Electrónica
+Capturadora HDMI Estándar modelo 000750,CSV01K-000750,64637.89,716,Video
+Teclado mecánico Premium modelo 000751,CSV01K-000751,64830.06,787,Cómputo
+Base de carga móvil Pro modelo 000752,CSV01K-000752,65022.23,858,Telefonía
+Punto de acceso WiFi Plus modelo 000753,CSV01K-000753,65214.40,929,Redes
+Batería recargable Eco modelo 000754,CSV01K-000754,65406.57,1000,Energía
+Bocinas estéreo Max modelo 000755,CSV01K-000755,65598.74,1071,Audio
+Cable USB-C Ultra modelo 000756,CSV01K-000756,65790.91,1142,Accesorios
+Etiquetadora térmica Compacto modelo 000757,CSV01K-000757,65983.08,1213,Impresión
+Lámpara de escritorio Estándar modelo 000758,CSV01K-000758,66175.25,1284,Oficina
+Alarma inalámbrica Premium modelo 000759,CSV01K-000759,66367.42,1355,Seguridad
+Tarjeta microSD Pro modelo 000760,CSV01K-000760,66559.59,1426,Almacenamiento
+Módulo electrónico Plus modelo 000761,CSV01K-000761,66751.76,1497,Electrónica
+Pantalla LED Eco modelo 000762,CSV01K-000762,66943.93,67,Video
+Monitor profesional Max modelo 000763,CSV01K-000763,67136.10,138,Cómputo
+Estación de conferencia Ultra modelo 000764,CSV01K-000764,67328.27,209,Telefonía
+Repetidor de señal Compacto modelo 000765,CSV01K-000765,67520.44,280,Redes
+Inversor de corriente Estándar modelo 000766,CSV01K-000766,67712.61,351,Energía
+Barra de sonido Premium modelo 000767,CSV01K-000767,67904.78,422,Audio
+Hub multipuerto Pro modelo 000768,CSV01K-000768,68096.95,493,Accesorios
+Impresora de etiquetas Plus modelo 000769,CSV01K-000769,68289.12,564,Impresión
+Silla ergonómica Eco modelo 000770,CSV01K-000770,68481.29,635,Oficina
+Cámara de vigilancia Max modelo 000771,CSV01K-000771,68673.46,706,Seguridad
+Unidad SSD Ultra modelo 000772,CSV01K-000772,68865.63,777,Almacenamiento
+Controlador digital Compacto modelo 000773,CSV01K-000773,69057.80,848,Electrónica
+Proyector portátil Estándar modelo 000774,CSV01K-000774,69249.97,919,Video
+Laptop empresarial Premium modelo 000775,CSV01K-000775,69442.14,990,Cómputo
+Teléfono IP Pro modelo 000776,CSV01K-000776,69634.31,1061,Telefonía
+Switch administrable Plus modelo 000777,CSV01K-000777,69826.48,1132,Redes
+Regulador de voltaje Eco modelo 000778,CSV01K-000778,70018.65,1203,Energía
+Micrófono USB Max modelo 000779,CSV01K-000779,70210.82,1274,Audio
+Soporte ajustable Ultra modelo 000780,CSV01K-000780,70402.99,1345,Accesorios
+Escáner documental Compacto modelo 000781,CSV01K-000781,70595.16,1416,Impresión
+Organizador de escritorio Estándar modelo 000782,CSV01K-000782,70787.33,1487,Oficina
+Sensor de movimiento Premium modelo 000783,CSV01K-000783,70979.50,57,Seguridad
+Memoria USB Pro modelo 000784,CSV01K-000784,71171.67,128,Almacenamiento
+Adaptador multifunción Plus modelo 000785,CSV01K-000785,71363.84,199,Electrónica
+Capturadora HDMI Eco modelo 000786,CSV01K-000786,71556.01,270,Video
+Teclado mecánico Max modelo 000787,CSV01K-000787,71748.18,341,Cómputo
+Base de carga móvil Ultra modelo 000788,CSV01K-000788,71940.35,412,Telefonía
+Punto de acceso WiFi Compacto modelo 000789,CSV01K-000789,72132.52,483,Redes
+Batería recargable Estándar modelo 000790,CSV01K-000790,72324.69,554,Energía
+Interfaz de audio Premium modelo 000791,CSV01K-000791,72516.86,625,Audio
+Cable USB-C Pro modelo 000792,CSV01K-000792,72709.03,696,Accesorios
+Etiquetadora térmica Plus modelo 000793,CSV01K-000793,72901.20,767,Impresión
+Lámpara de escritorio Eco modelo 000794,CSV01K-000794,73093.37,838,Oficina
+Alarma inalámbrica Max modelo 000795,CSV01K-000795,73285.54,909,Seguridad
+Tarjeta microSD Ultra modelo 000796,CSV01K-000796,73477.71,980,Almacenamiento
+Módulo electrónico Compacto modelo 000797,CSV01K-000797,73669.88,1051,Electrónica
+Soporte para monitor Estándar modelo 000798,CSV01K-000798,73862.05,1122,Video
+Monitor profesional Premium modelo 000799,CSV01K-000799,74054.22,1193,Cómputo
+Estación de conferencia Pro modelo 000800,CSV01K-000800,74246.39,1264,Telefonía
+Repetidor de señal Plus modelo 000801,CSV01K-000801,74438.56,1335,Redes
+Inversor de corriente Eco modelo 000802,CSV01K-000802,74630.73,1406,Energía
+Barra de sonido Max modelo 000803,CSV01K-000803,74822.90,1477,Audio
+Hub multipuerto Ultra modelo 000804,CSV01K-000804,75015.07,47,Accesorios
+Impresora láser Compacto modelo 000805,CSV01K-000805,75207.24,118,Impresión
+Silla ergonómica Estándar modelo 000806,CSV01K-000806,75399.41,189,Oficina
+Cámara de vigilancia Premium modelo 000807,CSV01K-000807,75591.58,260,Seguridad
+Unidad SSD Pro modelo 000808,CSV01K-000808,75783.75,331,Almacenamiento
+Controlador digital Plus modelo 000809,CSV01K-000809,75975.92,402,Electrónica
+Proyector portátil Eco modelo 000810,CSV01K-000810,76168.09,473,Video
+Laptop empresarial Max modelo 000811,CSV01K-000811,76360.26,544,Cómputo
+Auricular manos libres Ultra modelo 000812,CSV01K-000812,76552.43,615,Telefonía
+Switch administrable Compacto modelo 000813,CSV01K-000813,76744.60,686,Redes
+Regulador de voltaje Estándar modelo 000814,CSV01K-000814,76936.77,757,Energía
+Micrófono USB Premium modelo 000815,CSV01K-000815,77128.94,828,Audio
+Soporte ajustable Pro modelo 000816,CSV01K-000816,77321.11,899,Accesorios
+Escáner documental Plus modelo 000817,CSV01K-000817,77513.28,970,Impresión
+Organizador de escritorio Eco modelo 000818,CSV01K-000818,77705.45,1041,Oficina
+Cerradura electrónica Max modelo 000819,CSV01K-000819,77897.62,1112,Seguridad
+Memoria USB Ultra modelo 000820,CSV01K-000820,78089.79,1183,Almacenamiento
+Adaptador multifunción Compacto modelo 000821,CSV01K-000821,78281.96,1254,Electrónica
+"Capturadora HDMI Estándar modelo 000822, edición especial",CSV01K-000822,78474.13,1325,Video
+Teclado mecánico Premium modelo 000823,CSV01K-000823,78666.30,1396,Cómputo
+Base de carga móvil Pro modelo 000824,CSV01K-000824,78858.47,1467,Telefonía
+Punto de acceso WiFi Plus modelo 000825,CSV01K-000825,79050.64,37,Redes
+Supresor de picos Eco modelo 000826,CSV01K-000826,79242.81,108,Energía
+Interfaz de audio Max modelo 000827,CSV01K-000827,79434.98,179,Audio
+Cable USB-C Ultra modelo 000828,CSV01K-000828,79627.15,250,Accesorios
+Etiquetadora térmica Compacto modelo 000829,CSV01K-000829,79819.32,321,Impresión
+Lámpara de escritorio Estándar modelo 000830,CSV01K-000830,111.49,392,Oficina
+Alarma inalámbrica Premium modelo 000831,CSV01K-000831,303.66,463,Seguridad
+Tarjeta microSD Pro modelo 000832,CSV01K-000832,495.83,534,Almacenamiento
+Estación de carga Plus modelo 000833,CSV01K-000833,688.00,605,Electrónica
+Soporte para monitor Eco modelo 000834,CSV01K-000834,880.17,676,Video
+Monitor profesional Max modelo 000835,CSV01K-000835,1072.34,747,Cómputo
+Estación de conferencia Ultra modelo 000836,CSV01K-000836,1264.51,818,Telefonía
+Repetidor de señal Compacto modelo 000837,CSV01K-000837,1456.68,889,Redes
+Inversor de corriente Estándar modelo 000838,CSV01K-000838,1648.85,960,Energía
+Barra de sonido Premium modelo 000839,CSV01K-000839,1841.02,1031,Audio
+Mouse inalámbrico Pro modelo 000840,CSV01K-000840,2033.19,1102,Accesorios
+Impresora láser Plus modelo 000841,CSV01K-000841,2225.36,1173,Impresión
+Silla ergonómica Eco modelo 000842,CSV01K-000842,2417.53,1244,Oficina
+Cámara de vigilancia Max modelo 000843,CSV01K-000843,2609.70,1315,Seguridad
+Unidad SSD Ultra modelo 000844,CSV01K-000844,2801.87,1386,Almacenamiento
+Controlador digital Compacto modelo 000845,CSV01K-000845,2994.04,1457,Electrónica
+Proyector portátil Estándar modelo 000846,CSV01K-000846,3186.21,27,Video
+Mini PC Premium modelo 000847,CSV01K-000847,3378.38,98,Cómputo
+Auricular manos libres Pro modelo 000848,CSV01K-000848,3570.55,169,Telefonía
+Switch administrable Plus modelo 000849,CSV01K-000849,3762.72,240,Redes
+Regulador de voltaje Eco modelo 000850,CSV01K-000850,3954.89,311,Energía
+Micrófono USB Max modelo 000851,CSV01K-000851,4147.06,382,Audio
+Soporte ajustable Ultra modelo 000852,CSV01K-000852,4339.23,453,Accesorios
+Escáner documental Compacto modelo 000853,CSV01K-000853,4531.40,524,Impresión
+Destructora de papel Estándar modelo 000854,CSV01K-000854,4723.57,595,Oficina
+Cerradura electrónica Premium modelo 000855,CSV01K-000855,4915.74,666,Seguridad
+Memoria USB Pro modelo 000856,CSV01K-000856,5107.91,737,Almacenamiento
+Adaptador multifunción Plus modelo 000857,CSV01K-000857,5300.08,808,Electrónica
+Capturadora HDMI Eco modelo 000858,CSV01K-000858,5492.25,879,Video
+Teclado mecánico Max modelo 000859,CSV01K-000859,5684.42,950,Cómputo
+Base de carga móvil Ultra modelo 000860,CSV01K-000860,5876.59,1021,Telefonía
+Cable de red Cat6 Compacto modelo 000861,CSV01K-000861,6068.76,1092,Redes
+Supresor de picos Estándar modelo 000862,CSV01K-000862,6260.93,1163,Energía
+Interfaz de audio Premium modelo 000863,CSV01K-000863,6453.10,1234,Audio
+Cable USB-C Pro modelo 000864,CSV01K-000864,6645.27,1305,Accesorios
+Etiquetadora térmica Plus modelo 000865,CSV01K-000865,6837.44,1376,Impresión
+Lámpara de escritorio Eco modelo 000866,CSV01K-000866,7029.61,1447,Oficina
+Alarma inalámbrica Max modelo 000867,CSV01K-000867,7221.78,17,Seguridad
+Servidor NAS Ultra modelo 000868,CSV01K-000868,7413.95,88,Almacenamiento
+Estación de carga Compacto modelo 000869,CSV01K-000869,7606.12,159,Electrónica
+Soporte para monitor Estándar modelo 000870,CSV01K-000870,7798.29,230,Video
+Monitor profesional Premium modelo 000871,CSV01K-000871,7990.46,301,Cómputo
+Estación de conferencia Pro modelo 000872,CSV01K-000872,8182.63,372,Telefonía
+Repetidor de señal Plus modelo 000873,CSV01K-000873,8374.80,443,Redes
+Inversor de corriente Eco modelo 000874,CSV01K-000874,8566.97,514,Energía
+Audífonos Bluetooth Max modelo 000875,CSV01K-000875,8759.14,585,Audio
+Mouse inalámbrico Ultra modelo 000876,CSV01K-000876,8951.31,656,Accesorios
+Impresora láser Compacto modelo 000877,CSV01K-000877,9143.48,727,Impresión
+Silla ergonómica Estándar modelo 000878,CSV01K-000878,9335.65,798,Oficina
+Cámara de vigilancia Premium modelo 000879,CSV01K-000879,9527.82,869,Seguridad
+Unidad SSD Pro modelo 000880,CSV01K-000880,9719.99,940,Almacenamiento
+Controlador digital Plus modelo 000881,CSV01K-000881,9912.16,1011,Electrónica
+Cámara web HD Eco modelo 000882,CSV01K-000882,10104.33,1082,Video
+Mini PC Max modelo 000883,CSV01K-000883,10296.50,1153,Cómputo
+Auricular manos libres Ultra modelo 000884,CSV01K-000884,10488.67,1224,Telefonía
+Switch administrable Compacto modelo 000885,CSV01K-000885,10680.84,1295,Redes
+Regulador de voltaje Estándar modelo 000886,CSV01K-000886,10873.01,1366,Energía
+Micrófono USB Premium modelo 000887,CSV01K-000887,11065.18,1437,Audio
+Soporte ajustable Pro modelo 000888,CSV01K-000888,11257.35,7,Accesorios
+Tóner compatible Plus modelo 000889,CSV01K-000889,11449.52,78,Impresión
+Destructora de papel Eco modelo 000890,CSV01K-000890,11641.69,149,Oficina
+Cerradura electrónica Max modelo 000891,CSV01K-000891,11833.86,220,Seguridad
+Memoria USB Ultra modelo 000892,CSV01K-000892,12026.03,291,Almacenamiento
+Adaptador multifunción Compacto modelo 000893,CSV01K-000893,12218.20,362,Electrónica
+Capturadora HDMI Estándar modelo 000894,CSV01K-000894,12410.37,433,Video
+Teclado mecánico Premium modelo 000895,CSV01K-000895,12602.54,504,Cómputo
+Cargador rápido Pro modelo 000896,CSV01K-000896,12794.71,575,Telefonía
+Cable de red Cat6 Plus modelo 000897,CSV01K-000897,12986.88,646,Redes
+Supresor de picos Eco modelo 000898,CSV01K-000898,13179.05,717,Energía
+Interfaz de audio Max modelo 000899,CSV01K-000899,13371.22,788,Audio
+Cable USB-C Ultra modelo 000900,CSV01K-000900,13563.39,859,Accesorios
+Etiquetadora térmica Compacto modelo 000901,CSV01K-000901,13755.56,930,Impresión
+Lámpara de escritorio Estándar modelo 000902,CSV01K-000902,13947.73,1001,Oficina
+Detector de humo Premium modelo 000903,CSV01K-000903,14139.90,1072,Seguridad
+Servidor NAS Pro modelo 000904,CSV01K-000904,14332.07,1143,Almacenamiento
+Estación de carga Plus modelo 000905,CSV01K-000905,14524.24,1214,Electrónica
+Soporte para monitor Eco modelo 000906,CSV01K-000906,14716.41,1285,Video
+Monitor profesional Max modelo 000907,CSV01K-000907,14908.58,1356,Cómputo
+Estación de conferencia Ultra modelo 000908,CSV01K-000908,15100.75,1427,Telefonía
+Repetidor de señal Compacto modelo 000909,CSV01K-000909,15292.92,1498,Redes
+No-break UPS Estándar modelo 000910,CSV01K-000910,15485.09,68,Energía
+Audífonos Bluetooth Premium modelo 000911,CSV01K-000911,15677.26,139,Audio
+Mouse inalámbrico Pro modelo 000912,CSV01K-000912,15869.43,210,Accesorios
+Impresora láser Plus modelo 000913,CSV01K-000913,16061.60,281,Impresión
+Silla ergonómica Eco modelo 000914,CSV01K-000914,16253.77,352,Oficina
+Cámara de vigilancia Max modelo 000915,CSV01K-000915,16445.94,423,Seguridad
+Unidad SSD Ultra modelo 000916,CSV01K-000916,16638.11,494,Almacenamiento
+Sensor inteligente Compacto modelo 000917,CSV01K-000917,16830.28,565,Electrónica
+Cámara web HD Estándar modelo 000918,CSV01K-000918,17022.45,636,Video
+Mini PC Premium modelo 000919,CSV01K-000919,17214.62,707,Cómputo
+Auricular manos libres Pro modelo 000920,CSV01K-000920,17406.79,778,Telefonía
+Switch administrable Plus modelo 000921,CSV01K-000921,17598.96,849,Redes
+Regulador de voltaje Eco modelo 000922,CSV01K-000922,17791.13,920,Energía
+Micrófono USB Max modelo 000923,CSV01K-000923,17983.30,991,Audio
+Funda protectora Ultra modelo 000924,CSV01K-000924,18175.47,1062,Accesorios
+Tóner compatible Compacto modelo 000925,CSV01K-000925,18367.64,1133,Impresión
+Destructora de papel Estándar modelo 000926,CSV01K-000926,18559.81,1204,Oficina
+Cerradura electrónica Premium modelo 000927,CSV01K-000927,18751.98,1275,Seguridad
+Memoria USB Pro modelo 000928,CSV01K-000928,18944.15,1346,Almacenamiento
+Adaptador multifunción Plus modelo 000929,CSV01K-000929,19136.32,1417,Electrónica
+Capturadora HDMI Eco modelo 000930,CSV01K-000930,19328.49,1488,Video
+Memoria RAM Max modelo 000931,CSV01K-000931,19520.66,58,Cómputo
+Cargador rápido Ultra modelo 000932,CSV01K-000932,19712.83,129,Telefonía
+Cable de red Cat6 Compacto modelo 000933,CSV01K-000933,19905.00,200,Redes
+Supresor de picos Estándar modelo 000934,CSV01K-000934,20097.17,271,Energía
+Interfaz de audio Premium modelo 000935,CSV01K-000935,20289.34,342,Audio
+Cable USB-C Pro modelo 000936,CSV01K-000936,20481.51,413,Accesorios
+Etiquetadora térmica Plus modelo 000937,CSV01K-000937,20673.68,484,Impresión
+Calculadora científica Eco modelo 000938,CSV01K-000938,20865.85,555,Oficina
+Detector de humo Max modelo 000939,CSV01K-000939,21058.02,626,Seguridad
+Servidor NAS Ultra modelo 000940,CSV01K-000940,21250.19,697,Almacenamiento
+Estación de carga Compacto modelo 000941,CSV01K-000941,21442.36,768,Electrónica
+Soporte para monitor Estándar modelo 000942,CSV01K-000942,21634.53,839,Video
+Monitor profesional Premium modelo 000943,CSV01K-000943,21826.70,910,Cómputo
+Estación de conferencia Pro modelo 000944,CSV01K-000944,22018.87,981,Telefonía
+Router de alto rendimiento Plus modelo 000945,CSV01K-000945,22211.04,1052,Redes
+No-break UPS Eco modelo 000946,CSV01K-000946,22403.21,1123,Energía
+Audífonos Bluetooth Max modelo 000947,CSV01K-000947,22595.38,1194,Audio
+Mouse inalámbrico Ultra modelo 000948,CSV01K-000948,22787.55,1265,Accesorios
+Impresora láser Compacto modelo 000949,CSV01K-000949,22979.72,1336,Impresión
+Silla ergonómica Estándar modelo 000950,CSV01K-000950,23171.89,1407,Oficina
+Cámara de vigilancia Premium modelo 000951,CSV01K-000951,23364.06,1478,Seguridad
+Disco duro externo Pro modelo 000952,CSV01K-000952,23556.23,48,Almacenamiento
+Sensor inteligente Plus modelo 000953,CSV01K-000953,23748.40,119,Electrónica
+Cámara web HD Eco modelo 000954,CSV01K-000954,23940.57,190,Video
+Mini PC Max modelo 000955,CSV01K-000955,24132.74,261,Cómputo
+Auricular manos libres Ultra modelo 000956,CSV01K-000956,24324.91,332,Telefonía
+Switch administrable Compacto modelo 000957,CSV01K-000957,24517.08,403,Redes
+Regulador de voltaje Estándar modelo 000958,CSV01K-000958,24709.25,474,Energía
+"Bocinas estéreo Premium modelo 000959, edición especial",CSV01K-000959,24901.42,545,Audio
+Funda protectora Pro modelo 000960,CSV01K-000960,25093.59,616,Accesorios
+Tóner compatible Plus modelo 000961,CSV01K-000961,25285.76,687,Impresión
+Destructora de papel Eco modelo 000962,CSV01K-000962,25477.93,758,Oficina
+Cerradura electrónica Max modelo 000963,CSV01K-000963,25670.10,829,Seguridad
+Memoria USB Ultra modelo 000964,CSV01K-000964,25862.27,900,Almacenamiento
+Adaptador multifunción Compacto modelo 000965,CSV01K-000965,26054.44,971,Electrónica
+Pantalla LED Estándar modelo 000966,CSV01K-000966,26246.61,1042,Video
+Memoria RAM Premium modelo 000967,CSV01K-000967,26438.78,1113,Cómputo
+Cargador rápido Pro modelo 000968,CSV01K-000968,26630.95,1184,Telefonía
+Cable de red Cat6 Plus modelo 000969,CSV01K-000969,26823.12,1255,Redes
+Supresor de picos Eco modelo 000970,CSV01K-000970,27015.29,1326,Energía
+Interfaz de audio Max modelo 000971,CSV01K-000971,27207.46,1397,Audio
+Cable USB-C Ultra modelo 000972,CSV01K-000972,27399.63,1468,Accesorios
+Impresora de etiquetas Compacto modelo 000973,CSV01K-000973,27591.80,38,Impresión
+Calculadora científica Estándar modelo 000974,CSV01K-000974,27783.97,109,Oficina
+Detector de humo Premium modelo 000975,CSV01K-000975,27976.14,180,Seguridad
+Servidor NAS Pro modelo 000976,CSV01K-000976,28168.31,251,Almacenamiento
+Estación de carga Plus modelo 000977,CSV01K-000977,28360.48,322,Electrónica
+Soporte para monitor Eco modelo 000978,CSV01K-000978,28552.65,393,Video
+Monitor profesional Max modelo 000979,CSV01K-000979,28744.82,464,Cómputo
+Teléfono IP Ultra modelo 000980,CSV01K-000980,28936.99,535,Telefonía
+Router de alto rendimiento Compacto modelo 000981,CSV01K-000981,29129.16,606,Redes
+No-break UPS Estándar modelo 000982,CSV01K-000982,29321.33,677,Energía
+Audífonos Bluetooth Premium modelo 000983,CSV01K-000983,29513.50,748,Audio
+Mouse inalámbrico Pro modelo 000984,CSV01K-000984,29705.67,819,Accesorios
+Impresora láser Plus modelo 000985,CSV01K-000985,29897.84,890,Impresión
+Silla ergonómica Eco modelo 000986,CSV01K-000986,30090.01,961,Oficina
+Sensor de movimiento Max modelo 000987,CSV01K-000987,30282.18,1032,Seguridad
+Disco duro externo Ultra modelo 000988,CSV01K-000988,30474.35,1103,Almacenamiento
+Sensor inteligente Compacto modelo 000989,CSV01K-000989,30666.52,1174,Electrónica
+Cámara web HD Estándar modelo 000990,CSV01K-000990,30858.69,1245,Video
+Mini PC Premium modelo 000991,CSV01K-000991,31050.86,1316,Cómputo
+Auricular manos libres Pro modelo 000992,CSV01K-000992,31243.03,1387,Telefonía
+Switch administrable Plus modelo 000993,CSV01K-000993,31435.20,1458,Redes
+Batería recargable Eco modelo 000994,CSV01K-000994,31627.37,28,Energía
+Bocinas estéreo Max modelo 000995,CSV01K-000995,31819.54,99,Audio
+Funda protectora Ultra modelo 000996,CSV01K-000996,32011.71,170,Accesorios
+Tóner compatible Compacto modelo 000997,CSV01K-000997,32203.88,241,Impresión
+Destructora de papel Estándar modelo 000998,CSV01K-000998,32396.05,312,Oficina
+Cerradura electrónica Premium modelo 000999,CSV01K-000999,32588.22,383,Seguridad
+Memoria USB Pro modelo 001000,CSV01K-001000,32780.39,454,Almacenamiento

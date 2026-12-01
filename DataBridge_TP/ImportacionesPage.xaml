@@ -80,6 +80,7 @@
                 LineBreakMode="WordWrap" />
 
             <Label
+                TextColor="Red"
                 Text="Resultados de validación"
                 FontSize="18"
                 FontAttributes="Bold" />
@@ -145,6 +146,7 @@
 
             <Label
                 Grid.Row="0"
+                TextColor="Aqua"
                 Text="Historial de importaciones"
                 FontSize="18"
                 FontAttributes="Bold" />
